@@ -1,107 +1,89 @@
 {
-  "title": "MSAI今日新闻｜2026年11月21日 星期六（农历二月初一）｜汕头：多云 21°C",
-  "date_text": "2026年11月21日 星期六（农历二月初一）",
-  "weather_text": "汕头：多云 21°C",
-  "total_count": 11,
+  "title": "MSAI今日新闻｜2026年11月22日 星期日（农历二月初一）｜汕头：多云 22°C",
+  "date_text": "2026年11月22日 星期日（农历二月初一）",
+  "weather_text": "汕头：多云 22°C",
+  "total_count": 8,
   "hotspots": [
     {
+      "title": "伊朗革命卫队袭击巴林美军雷达",
+      "reason": "伊朗对美军设施发动袭击，局势紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-22/10735934.shtml"
+    },
+    {
       "title": "沙特拦截胡塞导弹致41死",
-      "reason": "中东冲突升级，突发新闻",
+      "reason": "沙特与胡塞冲突升级，致大量伤亡",
       "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735663.shtml"
     },
     {
-      "title": "秘鲁6.7级地震首都震感",
-      "reason": "南美强震，全球关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735617.shtml"
-    },
-    {
-      "title": "美股大跌 纳指回吐",
-      "reason": "股市大幅回调，金融波动",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735615.shtml"
+      "title": "商务部回应美禁中国电信获取号码",
+      "reason": "美方拟限中国电信获取号码，影响通信业",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-22/10735951.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "沙特拦截胡塞导弹，称成功拦截3枚",
-      "summary": "沙特称拦截3枚胡塞导弹，亦门媒体指袭击致41人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735663.shtml"
+      "short_title": "伊朗称袭击美军巴林雷达",
+      "summary": "伊朗革命卫队宣称击中美军两座防空雷达",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-22/10735934.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "秘鲁6.7级地震，首都有震感",
-      "summary": "秘鲁发生6.7级强震，首都利马感受明显",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735617.shtml"
+      "short_title": "沙特拦截胡塞导弹致41死争议",
+      "summary": "沙特称拦截3枚导弹，亦有媒体指责致41人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735663.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "APEC领袖赞深圳历史性一页",
+      "summary": "特朗普、普京等与会领袖称赞深圳成历史性页",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735832.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "经济日报：消弭经济‘温差’",
+      "summary": "提醒市场信心不可失，推动经济平稳增长",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735911.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "世界计算大会公布算力十大趋势",
-      "summary": "大会发布中国算力发展十大趋势，推动AI创新",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-20/10735564.shtml"
-    },
-    {
-      "category": "AI重点",
-      "short_title": "AI巡园助力广西陈皮精准种植",
-      "summary": "AI巡检系统提升陈皮产量，实现精准农业",
-      "link": "https://www.chinanews.com.cn/sh/2026/11-21/10735705.shtml"
+      "short_title": "AI控温核能供暖新体验",
+      "summary": "零碳暖流下AI调温核能供暖的实际感受",
+      "link": "https://www.chinanews.com.cn/sh/2026/11-22/10736035.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "日本核心CPI连涨62个月 通胀压力...",
-      "summary": "日本核心消费者物价指数连续62个月上升，通胀担忧升温",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-20/10735447.shtml"
-    },
-    {
-      "category": "国际/宏观重点",
-      "short_title": "“棕色黄金”废料利用 中国领跑",
-      "summary": "英国学者称中国在棕色黄金回收利用上处于领先地位",
-      "link": "https://www.chinanews.com.cn/gn/2026/11-21/10735709.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "SpaceX为英伟达芯片融资320亿...",
-      "summary": "马斯克SpaceX发行320亿美元债券，收益率超8%",
-      "link": "https://www.ithome.com/1/030/351.htm"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "美股大跌 纳指涨幅全数回吐",
-      "summary": "美国股市大幅下跌，纳斯达克年内涨幅全部回落",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735615.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "WorkBuddy公益版覆盖66万用...",
-      "summary": "WorkBuddy公益版覆盖66万用户，混元模型主导",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735619.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "国际金价跌至一年新低 消费热潮背后要...",
-      "summary": "金价创一年多低点，分析消费热潮的关键因素",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735605.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "丹麦驱逐俄武官 俄称将适当回应",
-      "summary": "丹麦宣布驱逐俄罗斯武官，俄方表示将作出适当回应",
+      "short_title": "丹麦驱逐俄官俄将适当回应",
+      "summary": "丹麦驱逐俄罗斯武官，俄方称将作出适当回应",
       "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735674.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "商务部回应美FCC限制中国电信",
+      "summary": "商务部发言人就美FCC拟禁中国电信获取美号码答问",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-22/10735951.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "算力补贴直达企业北京延庆上线",
+      "summary": "北京延庆推出词元服务平台，算力补贴直接到企业",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735881.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "82.40",
+      "pct": -0.048520135856370744,
+      "trend": "down"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "3,539.00",
+      "pct": -3.9750373083706414,
+      "trend": "down"
     },
     {
       "name": "大连棕榈油",
@@ -113,17 +95,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "7,287.00",
+      "pct": -0.03,
+      "trend": "down"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "8,072.00",
+      "pct": -0.26,
+      "trend": "down"
     }
   ],
-  "updated_at": "2026-11-21 15:36:32"
+  "updated_at": "2026-11-22 15:18:42"
 }

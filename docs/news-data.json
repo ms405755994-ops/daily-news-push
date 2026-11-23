@@ -1,89 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年11月22日 星期日（农历二月初一）｜汕头：多云 22°C",
-  "date_text": "2026年11月22日 星期日（农历二月初一）",
-  "weather_text": "汕头：多云 22°C",
-  "total_count": 8,
+  "title": "MSAI今日新闻｜2026年11月23日 星期一（农历二月初一）｜汕头：多云 24°C",
+  "date_text": "2026年11月23日 星期一（农历二月初一）",
+  "weather_text": "汕头：多云 24°C",
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "伊朗革命卫队袭击巴林美军雷达",
-      "reason": "伊朗对美军设施发动袭击，局势紧张",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-22/10735934.shtml"
+      "title": "泽连斯基求美供爱国者导弹",
+      "reason": "乌克兰紧急请求美军援助",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-23/10736321.shtml"
     },
     {
-      "title": "沙特拦截胡塞导弹致41死",
-      "reason": "沙特与胡塞冲突升级，致大量伤亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735663.shtml"
+      "title": "美伊谈判僵持冲突外溢",
+      "reason": "中东局势升级风险",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-23/10736273.shtml"
     },
     {
-      "title": "商务部回应美禁中国电信获取号码",
-      "reason": "美方拟限中国电信获取号码，影响通信业",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-22/10735951.shtml"
+      "title": "美加州检察长起诉OpenAI",
+      "reason": "AI安全监管升级",
+      "link": "https://www.ithome.com/1/030/921.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "伊朗称袭击美军巴林雷达",
-      "summary": "伊朗革命卫队宣称击中美军两座防空雷达",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-22/10735934.shtml"
+      "short_title": "泽连斯基求美供“爱国者”导弹",
+      "summary": "乌军一周袭击俄8处石油设施",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-23/10736321.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "沙特拦截胡塞导弹致41死争议",
-      "summary": "沙特称拦截3枚导弹，亦有媒体指责致41人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735663.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "APEC领袖赞深圳历史性一页",
-      "summary": "特朗普、普京等与会领袖称赞深圳成历史性页",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735832.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "经济日报：消弭经济‘温差’",
-      "summary": "提醒市场信心不可失，推动经济平稳增长",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735911.shtml"
+      "short_title": "日本熊本县4.1级地震",
+      "summary": "多地有震感，暂无人员伤亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-23/10736227.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI控温核能供暖新体验",
-      "summary": "零碳暖流下AI调温核能供暖的实际感受",
-      "link": "https://www.chinanews.com.cn/sh/2026/11-22/10736035.shtml"
+      "short_title": "OPC携AI短剧引爆热潮",
+      "summary": "创作者融合历史，短视频走红",
+      "link": "https://www.chinanews.com.cn/cul/2026/11-23/10736437.shtml"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "加州检察官起诉OpenAI",
+      "summary": "指责其忽视安全风险",
+      "link": "https://www.ithome.com/1/030/921.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "丹麦驱逐俄官俄将适当回应",
-      "summary": "丹麦驱逐俄罗斯武官，俄方称将作出适当回应",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-21/10735674.shtml"
+      "short_title": "绿色和平呼吁加强清洁技术",
+      "summary": "中国角色受关注，倡议全球行动",
+      "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736446.shtml"
+    },
+    {
+      "category": "国际/宏观重点",
+      "short_title": "外交部称对话是乌克兰唯一出路",
+      "summary": "中方坚持谈判解决危机",
+      "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736457.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "商务部回应美FCC限制中国电信",
-      "summary": "商务部发言人就美FCC拟禁中国电信获取美号码答问",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-22/10735951.shtml"
+      "short_title": "A股收评4600股飘红指数回升",
+      "summary": "三大指数触底反弹集体收涨",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-23/10736452.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "算力补贴直达企业北京延庆上线",
-      "summary": "北京延庆推出词元服务平台，算力补贴直接到企业",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-21/10735881.shtml"
+      "short_title": "湖南黄金水道重启引关注",
+      "summary": "断航半世纪后恢复，或提振金价",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-23/10736344.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "海南澄迈自贸港助游戏业腾飞",
+      "summary": "政策激活本地游戏，走向全球",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-23/10736478.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "万亿冰雪市场激活冬季消费",
+      "summary": "冰雪产业快速增长，带动消费升级",
+      "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736446.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "82.40",
-      "pct": -0.048520135856370744,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,539.00",
-      "pct": -3.9750373083706414,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "大连棕榈油",
@@ -95,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "7,287.00",
-      "pct": -0.03,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "8,072.00",
-      "pct": -0.26,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-22 15:18:42"
+  "updated_at": "2026-11-23 16:01:23"
 }

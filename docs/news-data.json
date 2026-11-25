@@ -1,91 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年11月24日 星期二（农历二月初一）｜汕头：多云 19°C",
-  "date_text": "2026年11月24日 星期二（农历二月初一）",
-  "weather_text": "汕头：多云 19°C",
+  "title": "MSAI今日新闻｜2026年11月25日 星期三（农历二月初一）｜汕头：阴 20°C",
+  "date_text": "2026年11月25日 星期三（农历二月初一）",
+  "weather_text": "汕头：阴 20°C",
   "total_count": 11,
   "hotspots": [
     {
-      "title": "金与正批瑞士制裁朝营",
-      "reason": "朝鲜制裁争议，突发外交冲突",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736883.shtml"
+      "title": "沙特联军袭击也门港口",
+      "reason": "中东冲突升级，影响红海航运",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737475.shtml"
     },
     {
-      "title": "哥伦比亚警指挥部遭无人机袭",
-      "reason": "无人机袭击警部，国际安全警示",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736779.shtml"
+      "title": "乌方袭击芬兰湾俄船",
+      "reason": "俄乌冲突外溢引多国担忧",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737420.shtml"
     },
     {
-      "title": "黄仁勋复职首亮相 英伟达涨31%",
-      "reason": "英伟达股价大涨，科技股波动显著",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736783.shtml"
+      "title": "胡塞武装袭击沙特高楼",
+      "reason": "中东安全形势再度紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737354.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "金与正谴责瑞士制裁",
-      "summary": "金正恩妹妹指责瑞士将朝鲜夏令营列入制裁名单",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736883.shtml"
+      "short_title": "沙特联军袭击也门荷台达港",
+      "summary": "沙特主导联军对也门港口发动空袭，造成重大损失。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737475.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "哥伦比亚警局遭无人机袭击",
-      "summary": "无人机攻击警察指挥部，致3名平民受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736779.shtml"
+      "short_title": "乌方袭击芬兰湾俄货船",
+      "summary": "泽连斯基确认乌军击沉俄船，引发外界担忧冲突外溢。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737420.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "太保产险助力援疆新篇章",
+      "summary": "太保产险“三心”服务在上海开展，支持边疆发展。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-25/10737531.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "A股收跌超4900只个股绿",
+      "summary": "三大指数全线下跌，超4900只股票收绿。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-25/10737546.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "宁夏银川经济提质同步",
+      "summary": "银川经济跃升，城市品质同步提升。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-25/10737616.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI渗透500款终端",
-      "summary": "近500款智能设备实现互联，推动万物智联",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-24/10736989.shtml"
+      "short_title": "谷歌Gemini推出隐私新设",
+      "summary": "用户可自行决定聊天记录是否用于AI训练。",
+      "link": "https://www.ithome.com/1/032/191.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "山东国企进军AI赛道",
-      "summary": "依托主业场景加速人工智能布局",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-24/10737079.shtml"
+      "short_title": "蔚来李斌：AI将主导汽车业",
+      "summary": "李斌称汽车将成为最大AI应用产业。",
+      "link": "https://www.ithome.com/1/032/191.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "巴西下调2026增速至1.9%",
-      "summary": "巴西将2026年GDP增长预期调至1.9%",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736739.shtml"
+      "short_title": "特朗普赦免感恩节火鸡",
+      "summary": "特朗普宣布赦免2026年感恩节火鸡，引热议。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737403.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "德总理会见北约秘书长",
-      "summary": "默茨与吕特会面，重点讨论乌克兰局势",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736738.shtml"
+      "short_title": "胡塞武装袭击沙特首都高楼",
+      "summary": "胡塞武装再次袭击利雅得，至少11人受伤。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-25/10737354.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "英伟达股价涨31%",
-      "summary": "黄仁勋复职首秀，股价单日飙升超31%",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10736783.shtml"
+      "short_title": "中美农业工作组京会首次",
+      "summary": "中美贸易理事会农业组在京举行首次会议。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-25/10737474.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "伊朗裁美付2900亿美元",
-      "summary": "伊朗法院判美国需支付巨额赔偿金",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10737043.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "秦岭冷水鱼出海",
-      "summary": "深山冷水鱼成功出口，生态渔业显活力",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-24/10737095.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "商务部回应欧盟混动车",
-      "summary": "欧盟对混合动力车设临时保障，中国作出回应",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-24/10737075.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "美国邮轮胃肠病爆发",
-      "summary": "近150名乘客出现呕吐腹泻症状",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-24/10737042.shtml"
+      "short_title": "新疆上线零工就业服务网",
+      "summary": "新疆打造零工就业平台，提升灵活就业机会。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-25/10737613.shtml"
     }
   ],
   "futures": [
@@ -125,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-24 18:16:30"
+  "updated_at": "2026-11-25 16:59:32"
 }

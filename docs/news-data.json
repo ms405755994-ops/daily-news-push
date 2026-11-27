@@ -1,85 +1,79 @@
 {
-  "title": "MSAI今日新闻｜2026年11月26日 星期四（农历二月初一）｜汕头：多云 19°C",
-  "date_text": "2026年11月26日 星期四（农历二月初一）",
-  "weather_text": "汕头：多云 19°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年11月27日 星期五（农历二月初一）｜汕头：阴 24°C",
+  "date_text": "2026年11月27日 星期五（农历二月初一）",
+  "weather_text": "汕头：阴 24°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "欧盟对15家俄罗斯实体实施贸易制...",
-      "reason": "欧盟加码制裁俄实体",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737929.shtml"
+      "title": "伊朗否认袭击科威特致两意死亡",
+      "reason": "突发国际安全事件",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738565.shtml"
     },
     {
-      "title": "也门胡塞武装称袭击沙特两个港口",
-      "reason": "胡塞武装袭击沙特港口",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737995.shtml"
+      "title": "A股大爆发 超5300股涨",
+      "reason": "金融市场大幅波动",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738736.shtml"
     },
     {
-      "title": "美国艾奥瓦州爆炸物引发健康担忧",
-      "reason": "美州爆炸物致健康风险",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737886.shtml"
+      "title": "乌无人艇星链终端突袭俄舰",
+      "reason": "新型无人武器冲突升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738656.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "美国艾奥瓦州引爆近5吨含铅炸药",
-      "summary": "大规模含铅爆炸物引发健康风险担忧",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737886.shtml"
+      "short_title": "伊朗否认科威特袭击意籍死亡",
+      "summary": "伊朗否认导致两名意大利人死亡，呼吁三国联合调查",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738565.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "也门胡塞武装袭击沙特两港口",
-      "summary": "胡塞称对沙特两大港口发动袭击",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737995.shtml"
+      "short_title": "A股大爆发 超5300只涨停",
+      "summary": "全市场超5300只个股上涨，行情强劲",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738736.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "空军33型装备亮相第十六航展",
-      "summary": "60余件装备体系化展示国产航空实力",
-      "link": "https://www.chinanews.com.cn/gn/2026/11-26/10738147.shtml"
+      "short_title": "中巴航天员携手进天宫",
+      "summary": "巴基斯坦各界热议两国航天员共同进入天宫",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738748.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "韩国央行基准利率升至3.25%",
-      "summary": "韩国央行将利率调高至3.25%",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10738071.shtml"
+      "short_title": "美国GDP上修至4.3%",
+      "summary": "美国将GDP大幅上调至4.3%，特朗普批评商务部",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738625.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "巴西强硬回击美拟加征新关税",
-      "summary": "巴西称不可接受美国新关税计划",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737961.shtml"
+      "short_title": "日本拟引进新型反舰导弹",
+      "summary": "日本计划采购新反舰导弹，可能加剧地区安全紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738592.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI出海广西示范助力高质量发展",
-      "summary": "广西AI企业走向国际提升竞争力",
-      "link": "https://www.chinanews.com.cn/sh/2026/11-26/10738153.shtml"
+      "short_title": "小米发布REDMI A55 4K电视",
+      "summary": "小米推出4K 165Hz REDMI A55电视，内...",
+      "link": "https://www.ithome.com/1/033/542.htm"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "高交会机器人足球赛受关注",
+      "summary": "第二十八届高交会展示机器人足球赛，吸引众多目光",
+      "link": "https://www.chinanews.com.cn/tp/2026/11-27/10738816.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "欧盟对15家俄企实施贸易制裁",
-      "summary": "欧盟新增制裁名单针对俄企业",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-26/10737929.shtml"
+      "short_title": "沙特与胡塞冲突升级",
+      "summary": "沙特与胡塞武装互袭加剧，地区安全形势紧张",
+      "link": "https://app.xinhuanet.com/news/article.html?articleId=202611264a48b06dcecf41e8a8ba31eb92291d55"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美国通胀超预期 加息在即",
-      "summary": "美国通胀高于预期 市场预期加息",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-26/10738062.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "商务部坚决反对美加征301关税",
-      "summary": "商务部称将维护企业合法权益",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-26/10738137.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "A股收评：超3600只个股跌绿",
-      "summary": "沪指涨、创业板涨、深指跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-26/10738107.shtml"
+      "short_title": "乌无人艇非洲突袭俄战舰",
+      "summary": "配星链终端的乌克兰无人艇在非洲攻击俄军战舰",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738656.shtml"
     }
   ],
   "futures": [
@@ -119,5 +113,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-26 16:46:11"
+  "updated_at": "2026-11-27 16:57:08"
 }

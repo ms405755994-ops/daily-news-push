@@ -1,79 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年11月27日 星期五（农历二月初一）｜汕头：阴 24°C",
-  "date_text": "2026年11月27日 星期五（农历二月初一）",
-  "weather_text": "汕头：阴 24°C",
-  "total_count": 9,
+  "title": "MSAI今日新闻｜2026年11月28日 星期六（农历二月初一）｜汕头：阴 26°C",
+  "date_text": "2026年11月28日 星期六（农历二月初一）",
+  "weather_text": "汕头：阴 26°C",
+  "total_count": 11,
   "hotspots": [
     {
-      "title": "伊朗否认袭击科威特致两意死亡",
-      "reason": "突发国际安全事件",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738565.shtml"
+      "title": "墨西哥抗议美国在墨开通举报热线",
+      "reason": "墨美关系紧张，引发外交争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml"
     },
     {
-      "title": "A股大爆发 超5300股涨",
-      "reason": "金融市场大幅波动",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738736.shtml"
+      "title": "法国第三季度经济环比下降0.2%",
+      "reason": "欧元区经济放缓，市场关注",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739107.shtml"
     },
     {
-      "title": "乌无人艇星链终端突袭俄舰",
-      "reason": "新型无人武器冲突升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738656.shtml"
+      "title": "黄金配置为何仍要看“周期”？",
+      "reason": "黄金价格波动，投资者关注",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "伊朗否认科威特袭击意籍死亡",
-      "summary": "伊朗否认导致两名意大利人死亡，呼吁三国联合调查",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738565.shtml"
+      "short_title": "科威特召见伊朗大使抗议",
+      "summary": "科威特指责伊朗持续袭击，召见伊朗大使。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739097.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "A股大爆发 超5300只涨停",
-      "summary": "全市场超5300只个股上涨，行情强劲",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738736.shtml"
+      "short_title": "乌克兰袭击俄舰引战火外溢担忧",
+      "summary": "乌克兰对俄舰船发动攻击，地区安全受威胁。",
+      "link": "https://news.bjd.com.cn/2026/11/27/12046488.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "中巴航天员携手进天宫",
-      "summary": "巴基斯坦各界热议两国航天员共同进入天宫",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738748.shtml"
+      "short_title": "巴基斯坦总理通话中国空间站",
+      "summary": "巴基斯坦总理与航天员在天宫进行天地通话。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "美国GDP上修至4.3%",
-      "summary": "美国将GDP大幅上调至4.3%，特朗普批评商务部",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738625.shtml"
+      "short_title": "墨西哥抗议美设举报热线",
+      "summary": "墨方不满美国在墨设立举报热线，表达抗议。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "日本拟引进新型反舰导弹",
-      "summary": "日本计划采购新反舰导弹，可能加剧地区安全紧张",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738592.shtml"
+      "short_title": "399元羽绒服热卖是消费降级吗",
+      "summary": "低价羽绒服热销，引发对消费降级的讨论。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739239.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "小米发布REDMI A55 4K电视",
-      "summary": "小米推出4K 165Hz REDMI A55电视，内...",
-      "link": "https://www.ithome.com/1/033/542.htm"
+      "short_title": "浙江县域打造AI森林探索路径",
+      "summary": "小城通过AI技术培育“AI森林”，推动数字化。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739245.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "高交会机器人足球赛受关注",
-      "summary": "第二十八届高交会展示机器人足球赛，吸引众多目光",
-      "link": "https://www.chinanews.com.cn/tp/2026/11-27/10738816.shtml"
+      "short_title": "高交会聚焦AI赋能实体产业",
+      "summary": "高交会展示AI在制造业等实体产业的应用案例。",
+      "link": "https://www.chinanews.com.cn/sh/2026/11-28/10739243.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "沙特与胡塞冲突升级",
-      "summary": "沙特与胡塞武装互袭加剧，地区安全形势紧张",
-      "link": "https://app.xinhuanet.com/news/article.html?articleId=202611264a48b06dcecf41e8a8ba31eb92291d55"
+      "short_title": "欧盟向巴勒斯坦提供2740万欧元援助",
+      "summary": "欧盟拨款2740万欧元用于巴勒斯坦医疗项目。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739109.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "乌无人艇非洲突袭俄战舰",
-      "summary": "配星链终端的乌克兰无人艇在非洲攻击俄军战舰",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738656.shtml"
+      "short_title": "法国三季度经济环比下降0.2%",
+      "summary": "法国2026年第三季度经济环比小幅下滑0.2%。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739107.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "黄金配置仍需关注周期性因素",
+      "summary": "投资黄金应结合经济周期进行配置判断。",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "特朗普赞黄仁勋回归英伟达",
+      "summary": "特朗普称黄仁勋重返英伟达是好事，市场关注。",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738926.shtml"
     }
   ],
   "futures": [
@@ -113,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-27 16:57:08"
+  "updated_at": "2026-11-28 16:17:52"
 }

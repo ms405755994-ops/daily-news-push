@@ -1,91 +1,79 @@
 {
-  "title": "MSAI今日新闻｜2026年11月28日 星期六（农历二月初一）｜汕头：阴 26°C",
-  "date_text": "2026年11月28日 星期六（农历二月初一）",
-  "weather_text": "汕头：阴 26°C",
-  "total_count": 11,
+  "title": "MSAI今日新闻｜2026年11月29日 星期日（农历二月初一）｜汕头：阴 22°C",
+  "date_text": "2026年11月29日 星期日（农历二月初一）",
+  "weather_text": "汕头：阴 22°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "墨西哥抗议美国在墨开通举报热线",
-      "reason": "墨美关系紧张，引发外交争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml"
+      "title": "美国加州突发5级地震",
+      "reason": "加州突发5级地震，震感强烈",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml"
     },
     {
-      "title": "法国第三季度经济环比下降0.2%",
-      "reason": "欧元区经济放缓，市场关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739107.shtml"
+      "title": "美方施压以色列停火协议",
+      "reason": "美施压以色列促停火",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml"
     },
     {
-      "title": "黄金配置为何仍要看“周期”？",
-      "reason": "黄金价格波动，投资者关注",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml"
+      "title": "A股利好：4000亿增量资金进场",
+      "reason": "A股将迎约4000亿资金流入",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "科威特召见伊朗大使抗议",
-      "summary": "科威特指责伊朗持续袭击，召见伊朗大使。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739097.shtml"
+      "short_title": "加州5级地震突发",
+      "summary": "加州凌晨5级地震，暂无人员伤亡报告",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "乌克兰袭击俄舰引战火外溢担忧",
-      "summary": "乌克兰对俄舰船发动攻击，地区安全受威胁。",
-      "link": "https://news.bjd.com.cn/2026/11/27/12046488.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "巴基斯坦总理通话中国空间站",
-      "summary": "巴基斯坦总理与航天员在天宫进行天地通话。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "墨西哥抗议美设举报热线",
-      "summary": "墨方不满美国在墨设立举报热线，表达抗议。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "399元羽绒服热卖是消费降级吗",
-      "summary": "低价羽绒服热销，引发对消费降级的讨论。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739239.shtml"
+      "short_title": "美方施压以色列停火",
+      "summary": "美国向以色列施压，推动加沙停火协议落实",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "浙江县域打造AI森林探索路径",
-      "summary": "小城通过AI技术培育“AI森林”，推动数字化。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739245.shtml"
+      "short_title": "校长研讨AI赋能教育",
+      "summary": "全国校长在郑州探讨AI在教育中的应用",
+      "link": "https://www.chinanews.com.cn/edu/2026/11-29/10739596.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "高交会聚焦AI赋能实体产业",
-      "summary": "高交会展示AI在制造业等实体产业的应用案例。",
-      "link": "https://www.chinanews.com.cn/sh/2026/11-28/10739243.shtml"
+      "short_title": "优必选推出Walker S3",
+      "summary": "国产化率超93%的人形机器人正式发布",
+      "link": "https://www.ithome.com/1/034/100.htm"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "A股迎近4000亿增量资金",
+      "summary": "重要政策调整将释放约4000亿元资金",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "美国新关税冲击中国",
+      "summary": "美国最新关税措施对中企形成多重压力",
+      "link": "https://www.huxiu.com/article/4909237.html"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "南非水果出口受压",
+      "summary": "厄尔尼诺与洪灾导致南非水果出口受阻",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "欧盟向巴勒斯坦提供2740万欧元援助",
-      "summary": "欧盟拨款2740万欧元用于巴勒斯坦医疗项目。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739109.shtml"
+      "short_title": "堪察加半岛6.8级地震",
+      "summary": "俄罗斯堪察加半岛发生6.8级深源地震",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "法国三季度经济环比下降0.2%",
-      "summary": "法国2026年第三季度经济环比小幅下滑0.2%。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739107.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "黄金配置仍需关注周期性因素",
-      "summary": "投资黄金应结合经济周期进行配置判断。",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "特朗普赞黄仁勋回归英伟达",
-      "summary": "特朗普称黄仁勋重返英伟达是好事，市场关注。",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-27/10738926.shtml"
+      "short_title": "阿富汗学校爆炸致10死",
+      "summary": "东部学校附近爆炸致10人死亡、110人受伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml"
     }
   ],
   "futures": [
@@ -125,5 +113,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-28 16:17:52"
+  "updated_at": "2026-11-29 15:51:24"
 }

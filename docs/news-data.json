@@ -1,91 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年11月30日 星期一（农历二月初一）｜汕头：晴 22°C",
-  "date_text": "2026年11月30日 星期一（农历二月初一）",
-  "weather_text": "汕头：晴 22°C",
+  "title": "MSAI今日新闻｜2026年12月2日 星期三（农历二月初一）｜汕头：多云 19°C",
+  "date_text": "2026年12月2日 星期三（农历二月初一）",
+  "weather_text": "汕头：多云 19°C",
   "total_count": 11,
   "hotspots": [
     {
-      "title": "外交部驳卫星恐怖传闻",
-      "reason": "涉及卫星与恐怖争议，外交部澄清",
-      "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml"
+      "title": "俄军空袭基辅   致4人死亡32...",
+      "reason": "基辅遭俄军空袭，致多人伤亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml"
     },
     {
-      "title": "阿拉斯加海域7.4级地震",
-      "reason": "海啸预警引关注，地区安全受威胁",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml"
+      "title": "沙特联军摧毁胡塞导弹无人机",
+      "reason": "沙特联军摧毁胡塞导弹无人机",
+      "link": "https://www.21jingji.com/article/20261201/herald/d338e3c0293024d11577388c69d0ca2a.html"
     },
     {
-      "title": "华为发布AI音频芯片",
-      "reason": "华为自研音频AI芯片，技术突破",
-      "link": "https://www.ithome.com/1/034/566.htm"
+      "title": "英伟达遵守美出口管制不向中转芯片",
+      "reason": "英伟达遵守美出口管制，芯片不向中转",
+      "link": "https://www.ithome.com/1/035/371.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "阿拉斯加海域7.4级地震 海啸预警",
-      "summary": "阿拉斯加近海强震触发海啸警报，暂无人员伤亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml"
+      "short_title": "俄军空袭基辅致4死32伤",
+      "summary": "基辅遭俄军空袭，造成4人死亡、32人受伤。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "拉特群岛附近7.2级地震",
-      "summary": "大约7.2级地震袭击拉特群岛，暂无明确损失报告",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "韩国中学持刀袭击致3伤",
-      "summary": "校外人员闯入教职办公室行凶，3人受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "绿电助力东北粮食大县转型",
-      "summary": "新能源推动县域经济升级，实现换道超车",
-      "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "美媒称伊朗利用星链打击美军",
-      "summary": "伊朗据称借星链技术对美军实施攻击",
-      "link": "https://app.xinhuanet.com/news/article.html?articleId=202611295c335f4a6971485c97668881b90dc203"
+      "short_title": "沙特联军摧毁胡塞导弹无人机",
+      "summary": "沙特主导联军称已摧毁胡塞武装发射的导弹和无人机。",
+      "link": "https://www.21jingji.com/article/20261201/herald/d338e3c0293024d11577388c69d0ca2a.html"
     },
     {
       "category": "AI重点",
-      "short_title": "华为发布第三代音频AI芯片",
-      "summary": "自研芯片搭载FreeBuds 7耳机，提升音频体验",
-      "link": "https://www.ithome.com/1/034/566.htm"
+      "short_title": "温州AI内容生态大会聚焦人机关系",
+      "summary": "温州龙湾AI内容生态大会探讨人机关系。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "韩国已故学霸涉AI作弊被调查",
-      "summary": "警方扣押手机，调查其利用AI作弊嫌疑",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml"
+      "short_title": "读懂中国会场聚焦AI助中医药创新",
+      "summary": "“读懂中国”会议关注AI技术在中医药创新中的新路径。",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741025.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "中国女篮三员谈留澳成长体会",
+      "summary": "三名中国女篮球员分享在澳洲留学训练的收获与感悟。",
+      "link": "https://app.xinhuanet.com/news/article.html?articleId=2026120193bb08739bf24a72968d5ac04e942a3b"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "青岛CMG电影文化嘉年华聚焦电影经济",
+      "summary": "青岛专场聚焦电影与消费新业态的融合发展。",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-01/10741011.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "云南临沧新就业群体参与基层治理",
+      "summary": "边跑边看模式下，临沧新就业群体积极参与社区治理。",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741018.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "外交部驳斥卫星恐怖袭击传闻",
-      "summary": "官方称卫星与恐怖袭击毫无关联",
-      "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml"
+      "short_title": "印尼10月贸易顺差降至16.5亿美元",
+      "summary": "印尼10月贸易顺差降至16.5亿美元，油气进口增逾八...",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740842.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "泽连斯基称乌方愿沿前线停火",
-      "summary": "乌克兰表示愿在当前战线实现停火谈判",
-      "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml"
+      "short_title": "尼泊尔推出25项经济提振措施",
+      "summary": "尼泊尔政府公布25项措施，旨在刺激经济增长。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740777.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股大涨 超4900只个股飘红",
-      "summary": "三大指数齐涨，成交额突破2万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740088.shtml"
+      "short_title": "英伟达CEO称未向华转运芯片，遵守美...",
+      "summary": "英伟达CEO称未向华转运芯片，遵守美出口管制。",
+      "link": "https://www.ithome.com/1/035/371.htm"
     },
     {
       "category": "金融重点",
-      "short_title": "金价大幅回调 银行发出预警",
-      "summary": "黄金价格下跌，机构提醒配置风险",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740029.shtml"
+      "short_title": "机器人出口限制冲击机器狗市场",
+      "summary": "新出口限制主要影响机器狗，短期内情绪波动明显。",
+      "link": "https://m.sohu.com/a/1108712830_121157270?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
     }
   ],
   "futures": [
@@ -125,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-11-30 16:52:56"
+  "updated_at": "2026-12-02 00:29:25"
 }

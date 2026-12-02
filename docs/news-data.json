@@ -1,91 +1,79 @@
 {
-  "title": "MSAI今日新闻｜2026年12月2日 星期三（农历二月初一）｜汕头：多云 19°C",
-  "date_text": "2026年12月2日 星期三（农历二月初一）",
-  "weather_text": "汕头：多云 19°C",
-  "total_count": 11,
+  "title": "MSAI今日新闻｜2026年12月3日 星期四（农历二月初一）｜汕头：雾 19°C",
+  "date_text": "2026年12月3日 星期四（农历二月初一）",
+  "weather_text": "汕头：雾 19°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "俄军空袭基辅   致4人死亡32...",
-      "reason": "基辅遭俄军空袭，致多人伤亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml"
+      "title": "俄货船埃及海域疑遭袭沉没",
+      "reason": "突发国际海上安全事件",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741394.shtml"
     },
     {
-      "title": "沙特联军摧毁胡塞导弹无人机",
-      "reason": "沙特联军摧毁胡塞导弹无人机",
-      "link": "https://www.21jingji.com/article/20261201/herald/d338e3c0293024d11577388c69d0ca2a.html"
+      "title": "巴西第三季度经济环比下降0.4%",
+      "reason": "金融波动影响全球市场",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml"
     },
     {
-      "title": "英伟达遵守美出口管制不向中转芯片",
-      "reason": "英伟达遵守美出口管制，芯片不向中转",
-      "link": "https://www.ithome.com/1/035/371.htm"
+      "title": "欧盟AI脱衣禁令生效",
+      "reason": "AI监管新规冲击行业",
+      "link": "https://www.ithome.com/1/036/046.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "俄军空袭基辅致4死32伤",
-      "summary": "基辅遭俄军空袭，造成4人死亡、32人受伤。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml"
+      "short_title": "俄罗斯货船疑遭袭击沉没",
+      "summary": "埃及近海货船被疑攻击后沉入海底",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741394.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "沙特联军摧毁胡塞导弹无人机",
-      "summary": "沙特主导联军称已摧毁胡塞武装发射的导弹和无人机。",
-      "link": "https://www.21jingji.com/article/20261201/herald/d338e3c0293024d11577388c69d0ca2a.html"
+      "short_title": "美国本季流感病例超460万",
+      "summary": "已致约3400人死亡，公共卫生紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741600.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "北京短池世锦赛获银铜",
+      "summary": "唐钱婷破世界纪录，成绩斐然",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741732.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "华为余承东透露制裁影响",
+      "summary": "海外安卓、国内Windows受限",
+      "link": "https://www.ithome.com/1/036/039.htm"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "人形机器人伦理标准将制定",
+      "summary": "规范设计要求，推动安全发展",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "温州AI内容生态大会聚焦人机关系",
-      "summary": "温州龙湾AI内容生态大会探讨人机关系。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml"
+      "short_title": "AI助力银发康养产业突破",
+      "summary": "智能技术提升老年健康服务",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741727.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "读懂中国会场聚焦AI助中医药创新",
-      "summary": "“读懂中国”会议关注AI技术在中医药创新中的新路径。",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741025.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "中国女篮三员谈留澳成长体会",
-      "summary": "三名中国女篮球员分享在澳洲留学训练的收获与感悟。",
-      "link": "https://app.xinhuanet.com/news/article.html?articleId=2026120193bb08739bf24a72968d5ac04e942a3b"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "青岛CMG电影文化嘉年华聚焦电影经济",
-      "summary": "青岛专场聚焦电影与消费新业态的融合发展。",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-01/10741011.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "云南临沧新就业群体参与基层治理",
-      "summary": "边跑边看模式下，临沧新就业群体积极参与社区治理。",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741018.shtml"
+      "short_title": "欧盟AI脱衣禁令生效",
+      "summary": "违规最高罚3500万欧元或7%营业额",
+      "link": "https://www.ithome.com/1/036/046.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "印尼10月贸易顺差降至16.5亿美元",
-      "summary": "印尼10月贸易顺差降至16.5亿美元，油气进口增逾八...",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740842.shtml"
+      "short_title": "尼日利亚中部武装袭击致52死",
+      "summary": "多地冲突升级，死亡人数上升",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741448.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "尼泊尔推出25项经济提振措施",
-      "summary": "尼泊尔政府公布25项措施，旨在刺激经济增长。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740777.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "英伟达CEO称未向华转运芯片，遵守美...",
-      "summary": "英伟达CEO称未向华转运芯片，遵守美出口管制。",
-      "link": "https://www.ithome.com/1/035/371.htm"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "机器人出口限制冲击机器狗市场",
-      "summary": "新出口限制主要影响机器狗，短期内情绪波动明显。",
-      "link": "https://m.sohu.com/a/1108712830_121157270?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      "short_title": "巴西第三季经济环比降0.4%",
+      "summary": "增长放缓，经济面临挑战",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml"
     }
   ],
   "futures": [
@@ -125,5 +113,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-02 00:29:25"
+  "updated_at": "2026-12-03 05:54:50"
 }

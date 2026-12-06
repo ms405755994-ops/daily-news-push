@@ -1,79 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年12月5日 星期六（农历二月初一）｜汕头：阴 25°C",
-  "date_text": "2026年12月5日 星期六（农历二月初一）",
-  "weather_text": "汕头：阴 25°C",
-  "total_count": 9,
+  "title": "MSAI今日新闻｜2026年12月6日 星期日（农历二月初一）｜汕头：阴 27°C",
+  "date_text": "2026年12月6日 星期日（农历二月初一）",
+  "weather_text": "汕头：阴 27°C",
+  "total_count": 11,
   "hotspots": [
     {
-      "title": "美F-16在霍尔木兹海峡坠毁",
-      "reason": "霍尔木兹海峡紧张局势升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml"
+      "title": "算力金属爆发价涨350%",
+      "reason": "算力金属价格飙升，金融市场波动",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml"
     },
     {
-      "title": "算法驱动AI能力提升",
-      "reason": "算力下降仍提升，算法关键",
-      "link": "https://www.ithome.com/1/037/448.htm"
+      "title": "日本民众抗议远程导弹部署",
+      "reason": "日本民众抗议远程导弹，引发地区紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml"
     },
     {
-      "title": "美国11月非农就业下降",
-      "reason": "失业率升至4%，市场关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml"
+      "title": "公安部通报AI大模型监管",
+      "reason": "AI大模型数据安全问题受监管关注",
+      "link": "https://www.ithome.com/1/037/692.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "055驱逐舰亮相航展",
-      "summary": "055型导弹驱逐舰首次公开，展示海军实力",
-      "link": "https://www.ithome.com/1/037/447.htm"
+      "short_title": "算力金属涨350%",
+      "summary": "算力金属价格飙升，涨幅达350%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "美F-16坠毁霍尔木兹",
-      "summary": "美军F-16在霍尔木兹海峡坠毁，特朗普作出回应",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml"
+      "short_title": "日本民众抗议导弹部署",
+      "summary": "日本民众上街示威，反对政府部署远程导弹",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "武汉算力券补贴提升至1亿元",
-      "summary": "武汉将算力券年度补贴提升至1亿元，支持创新",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml"
+      "short_title": "平陆运河“十五五”方案出炉",
+      "summary": "平陆运河经济带建设规划正式发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743684.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "荣耀X10 Note规格曝光",
-      "summary": "7.5英寸LCD屏+入门级5G芯片，荣耀X10 No...",
-      "link": "https://www.ithome.com/1/037/459.htm"
+      "short_title": "中医药供应链国际大会召开",
+      "summary": "聚焦跨境协同，推动中医药全球供应",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "特朗普任命美驻联大代表为新闻秘书",
-      "summary": "特朗普宣布美驻联合国代表转任白宫新闻秘书",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml"
+      "short_title": "中国机器人迈入作业模式",
+      "summary": "机器人从舞台走向工位，开启作业新阶段",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743433.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "Anthropic：AI进步靠算法非...",
-      "summary": "Anthropic称模型算力低，能力提升更依赖算法创...",
-      "link": "https://www.ithome.com/1/037/448.htm"
+      "short_title": "国家发布脑机接口专利指引",
+      "summary": "知识产权局推出AI+脑机接口专利指南",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "英王会见科技巨头谈AI监管",
-      "summary": "查尔斯三世与谷歌等会面，推动AI监管框架建设",
-      "link": "https://www.ithome.com/1/037/449.htm"
+      "short_title": "公安部通报AI大模型监管",
+      "summary": "超六成企业数据环节存问题，监管加强",
+      "link": "https://www.ithome.com/1/037/692.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美国11月非农就业下降6000",
-      "summary": "美国11月非农岗位减少6000，失业率升至4.0%",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml"
+      "short_title": "中方强硬回击美涉华人权言论",
+      "summary": "中方表示坚决反对美国等国错误指责",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "经合组织上调英经济预期",
-      "summary": "经合组织将英国经济增长预期上调",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml"
+      "short_title": "伊朗称美军误击己方F-16",
+      "summary": "伊朗指美军误击自机，尚未获美方证实",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743556.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "英伟达风波促芯片厂降依赖",
+      "summary": "SK海力士、台积电谋求降低对英伟达依赖",
+      "link": "https://www.ithome.com/1/037/691.htm"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "菲律宾11月通胀回落至7.4%",
+      "summary": "燃油食品涨幅放缓，通胀率降至7.4%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml"
     }
   ],
   "futures": [
@@ -113,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-05 16:15:31"
+  "updated_at": "2026-12-06 15:59:59"
 }

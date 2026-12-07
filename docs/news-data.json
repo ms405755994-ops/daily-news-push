@@ -1,107 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月6日 星期日（农历二月初一）｜汕头：阴 27°C",
-  "date_text": "2026年12月6日 星期日（农历二月初一）",
+  "title": "MSAI今日新闻｜2026年12月7日 星期一（农历二月初一）｜汕头：阴 27°C",
+  "date_text": "2026年12月7日 星期一（农历二月初一）",
   "weather_text": "汕头：阴 27°C",
-  "total_count": 11,
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "算力金属爆发价涨350%",
-      "reason": "算力金属价格飙升，金融市场波动",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml"
+      "title": "沙特利雅得地标遭胡塞无人机袭击",
+      "reason": "中东局势再度升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml"
     },
     {
-      "title": "日本民众抗议远程导弹部署",
-      "reason": "日本民众抗议远程导弹，引发地区紧张",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml"
+      "title": "霍尔木兹海峡F-16误击事件",
+      "reason": "美伊紧张局势升温",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml"
     },
     {
-      "title": "公安部通报AI大模型监管",
-      "reason": "AI大模型数据安全问题受监管关注",
-      "link": "https://www.ithome.com/1/037/692.htm"
+      "title": "李开复：AI将低价普及",
+      "reason": "AI降价加速行业渗透",
+      "link": "https://www.ithome.com/1/038/014.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "算力金属涨350%",
-      "summary": "算力金属价格飙升，涨幅达350%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml"
+      "short_title": "沙特利雅得地标遭胡塞无人机袭击",
+      "summary": "也门胡塞武装使用无人机攻击沙特标志性建筑",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "日本民众抗议导弹部署",
-      "summary": "日本民众上街示威，反对政府部署远程导弹",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml"
+      "short_title": "美军F-16在霍尔木兹海峡误击坠毁",
+      "summary": "美军称该机系误击导致坠落",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "平陆运河“十五五”方案出炉",
-      "summary": "平陆运河经济带建设规划正式发布",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743684.shtml"
+      "short_title": "中国机器人进军印尼市场",
+      "summary": "国产机器人企业布局印尼，拓展海外",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744129.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "中医药供应链国际大会召开",
-      "summary": "聚焦跨境协同，推动中医药全球供应",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml"
+      "short_title": "我国电力装备出口结构优化",
+      "summary": "电力装备出口比重提升，结构持续改善",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744262.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "中国机器人迈入作业模式",
-      "summary": "机器人从舞台走向工位，开启作业新阶段",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743433.shtml"
+      "short_title": "清远圣诞订单推动玩具出口",
+      "summary": "圣诞需求旺盛，玩具文化用品出口增长",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744222.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "国家发布脑机接口专利指引",
-      "summary": "知识产权局推出AI+脑机接口专利指南",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml"
+      "short_title": "李开复：AI将以低价普及",
+      "summary": "李开复预测AI产品将实现压倒性低价",
+      "link": "https://www.ithome.com/1/038/014.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "公安部通报AI大模型监管",
-      "summary": "超六成企业数据环节存问题，监管加强",
-      "link": "https://www.ithome.com/1/037/692.htm"
+      "short_title": "苹果高管克雷格反对iOS重构",
+      "summary": "AI智能体兴起，克雷格不赞成重写iOS系统",
+      "link": "https://www.ithome.com/1/038/084.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "中方强硬回击美涉华人权言论",
-      "summary": "中方表示坚决反对美国等国错误指责",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml"
+      "short_title": "以色列正直党成功组建政府",
+      "summary": "正直党领袖宣布组阁，待议会批准",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "伊朗称美军误击己方F-16",
-      "summary": "伊朗指美军误击自机，尚未获美方证实",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743556.shtml"
+      "short_title": "苏丹14家制药厂恢复运营",
+      "summary": "冲突破坏后，制药厂已重新投产",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744147.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "英伟达风波促芯片厂降依赖",
-      "summary": "SK海力士、台积电谋求降低对英伟达依赖",
-      "link": "https://www.ithome.com/1/037/691.htm"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "菲律宾11月通胀回落至7.4%",
-      "summary": "燃油食品涨幅放缓，通胀率降至7.4%",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml"
+      "short_title": "A股收评：三大指数全线下跌",
+      "summary": "超3800只个股跌，市场整体走弱",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "84.59",
+      "pct": 1.7318099819603097,
+      "trend": "up"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "3,815.90",
+      "pct": 0.8616816007189465,
+      "trend": "up"
     },
     {
       "name": "大连棕榈油",
@@ -113,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "7,287.00",
+      "pct": -0.03,
+      "trend": "down"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "8,072.00",
+      "pct": -0.26,
+      "trend": "down"
     }
   ],
-  "updated_at": "2026-12-06 15:59:59"
+  "updated_at": "2026-12-07 16:47:53"
 }

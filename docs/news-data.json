@@ -1,100 +1,94 @@
 {
-  "title": "MSAI今日新闻｜2026年12月7日 星期一（农历二月初一）｜汕头：阴 27°C",
-  "date_text": "2026年12月7日 星期一（农历二月初一）",
-  "weather_text": "汕头：阴 27°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年12月8日 星期二（农历二月初一）｜汕头：晴 25°C",
+  "date_text": "2026年12月8日 星期二（农历二月初一）",
+  "weather_text": "汕头：晴 25°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "沙特利雅得地标遭胡塞无人机袭击",
-      "reason": "中东局势再度升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml"
+      "title": "美军机坠毁 美方回应",
+      "reason": "突发美军机坠毁，影响全球局势",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml"
     },
     {
-      "title": "霍尔木兹海峡F-16误击事件",
-      "reason": "美伊紧张局势升温",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml"
+      "title": "英伟达市值四天蒸发4万亿",
+      "reason": "英伟达市值骤跌，金融市场震荡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml"
     },
     {
-      "title": "李开复：AI将低价普及",
-      "reason": "AI降价加速行业渗透",
-      "link": "https://www.ithome.com/1/038/014.htm"
+      "title": "英伟达、OpenAI、微软结AI...",
+      "reason": "AI巨头联手，行业格局或变",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "沙特利雅得地标遭胡塞无人机袭击",
-      "summary": "也门胡塞武装使用无人机攻击沙特标志性建筑",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml"
-    },
-    {
-      "category": "突发新闻",
-      "short_title": "美军F-16在霍尔木兹海峡误击坠毁",
-      "summary": "美军称该机系误击导致坠落",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml"
+      "short_title": "美军机坠毁万斯回应",
+      "summary": "万斯称美未进入大规模作战阶段",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "中国机器人进军印尼市场",
-      "summary": "国产机器人企业布局印尼，拓展海外",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744129.shtml"
+      "short_title": "中国手术机器人首赴意大利",
+      "summary": "国产手术机器人在意大利医院正式使用",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744948.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "我国电力装备出口结构优化",
-      "summary": "电力装备出口比重提升，结构持续改善",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744262.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "清远圣诞订单推动玩具出口",
-      "summary": "圣诞需求旺盛，玩具文化用品出口增长",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744222.shtml"
+      "short_title": "腾讯CF新作《潜伏》预告发布",
+      "summary": "《穿越火线：潜伏》首支预告亮相TGA2026",
+      "link": "https://www.ithome.com/1/038/803.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "李开复：AI将以低价普及",
-      "summary": "李开复预测AI产品将实现压倒性低价",
-      "link": "https://www.ithome.com/1/038/014.htm"
+      "short_title": "AI黑客连破三企业",
+      "summary": "黑客利用AI快速破解企业加密程序",
+      "link": "https://www.ithome.com/1/038/777.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "苹果高管克雷格反对iOS重构",
-      "summary": "AI智能体兴起，克雷格不赞成重写iOS系统",
-      "link": "https://www.ithome.com/1/038/084.htm"
+      "short_title": "英伟达、OpenAI、微软组AI联盟",
+      "summary": "三巨头合作推动人工智能技术发展",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "以色列正直党成功组建政府",
-      "summary": "正直党领袖宣布组阁，待议会批准",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml"
+      "short_title": "港与白俄、摩洛哥签争议备忘录",
+      "summary": "香港与两国签署争议避免合作协议",
+      "link": "https://www.chinanews.com.cn/dwq/2026/12-08/10745015.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "苏丹14家制药厂恢复运营",
-      "summary": "冲突破坏后，制药厂已重新投产",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744147.shtml"
+      "short_title": "法国央行长呼吁削减赤字",
+      "summary": "央行行长建议议会通过削减赤字预算法案",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744644.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股收评：三大指数全线下跌",
-      "summary": "超3800只个股跌，市场整体走弱",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml"
+      "short_title": "英伟达股东起诉黄仁勋复职",
+      "summary": "股东诉讼导致市值四天蒸发逾4万亿元",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "宁夏银川探索算力词元交易",
+      "summary": "银川试点算力词元化交易平台建设",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "84.59",
-      "pct": 1.7318099819603097,
+      "price": "82.47",
+      "pct": 1.0785635494545844,
       "trend": "up"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,815.90",
-      "pct": 0.8616816007189465,
+      "price": "3,805.60",
+      "pct": 0.5495666878038397,
       "trend": "up"
     },
     {
@@ -119,5 +113,5 @@
       "trend": "down"
     }
   ],
-  "updated_at": "2026-12-07 16:47:53"
+  "updated_at": "2026-12-08 19:09:28"
 }

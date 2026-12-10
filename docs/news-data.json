@@ -1,101 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月9日 星期三（农历二月初一）｜汕头：小雨 21°C",
-  "date_text": "2026年12月9日 星期三（农历二月初一）",
-  "weather_text": "汕头：小雨 21°C",
+  "title": "MSAI今日新闻｜2026年12月10日 星期四（农历二月初一）｜汕头：阴 18°C",
+  "date_text": "2026年12月10日 星期四（农历二月初一）",
+  "weather_text": "汕头：阴 18°C",
   "total_count": 10,
   "hotspots": [
     {
-      "title": "美财政部制裁协助伊朗的全球",
-      "reason": "美国制裁伊朗运输网络，影响全球贸易",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml"
+      "title": "纽约市长道歉对地铁袭击反应不足",
+      "reason": "纽约市长道歉引发关注",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746398.shtml"
     },
     {
-      "title": "A股收评：超4400只个股飘绿",
-      "reason": "A股大幅下跌，市场情绪转弱",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml"
+      "title": "美联储加息如期落地",
+      "reason": "美联储加息影响全球金融",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746165.shtml"
     },
     {
-      "title": "中国信通院12月“方升”大模型",
-      "reason": "国产大模型排名首位，显AI实力",
-      "link": "https://www.ithome.com/1/039/458.htm"
+      "title": "以色列政坛或迎变局",
+      "reason": "以色列政治格局或大变",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746445.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "美财政部制裁伊朗运输网络",
-      "summary": "美国财政部对伊朗物流网络实施制裁",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml"
-    },
-    {
-      "category": "突发新闻",
-      "short_title": "阿富汗空袭巴基斯坦致24伤亡",
-      "summary": "阿富汗称空袭巴基斯坦已致24人受伤或死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml"
+      "short_title": "纽约市长为梁杰财地铁遇袭致歉",
+      "summary": "市长称对致命袭击反应不足并公开道歉",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746398.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "越剧120周年：传统与当代",
-      "summary": "越剧庆120年，探讨根脉与现代表达",
-      "link": "https://www.chinanews.com.cn/dxw/2026/12-09/10745702.shtml"
+      "short_title": "中央经济工作会议强调信心预期",
+      "summary": "会议提出稳增长、促改革新举措",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746511.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "侨商南宁谈AI跨境合作",
-      "summary": "新老侨商在南宁交流AI时代的跨境合作",
-      "link": "https://www.chinanews.com.cn/hr/2026/12-09/10745703.shtml"
+      "short_title": "电力行业首套全国产超算投运",
+      "summary": "打造算力底座提升能源数据处理能力",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746462.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "南京开发区副主任被执行死刑",
-      "summary": "原常务副主任杨有林因罪被执行死刑",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml"
+      "short_title": "2027经济工作聚焦六大关键",
+      "summary": "提出六项任务确保经济平稳运行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746488.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "信通院12月大模型评测出炉",
-      "summary": "Claude Fable居首，MiniMax M4入...",
-      "link": "https://www.ithome.com/1/039/458.htm"
+      "short_title": "桂林举办AI教育创新大赛决赛",
+      "summary": "高校与企业展示AI教学新方案",
+      "link": "https://www.chinanews.com.cn/edu/2026/12-10/10746535.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "京津冀自贸区推进AI数字贸易",
-      "summary": "三地自贸区合作人工智能与数字贸易",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml"
+      "short_title": "宇树科技称机器人或免费服务",
+      "summary": "王兴兴预测机器人将普惠大众",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746512.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "欧盟拟禁AI读取脑数据",
-      "summary": "立法防止职场脑力监控，保护员工隐私",
-      "link": "https://www.ithome.com/1/039/486.htm"
+      "short_title": "以色列议会办公室腾出引政局变动",
+      "summary": "新政府将接受信任投票，局势紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746445.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美议院哀悼梁杰财",
-      "summary": "美国众议院为中国公民梁杰财默哀",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745373.shtml"
+      "short_title": "普京年度盘点聚焦涉华与俄美关系",
+      "summary": "普京发表多项对华及国际立场声明",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746549.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股收评超4400只飘绿",
-      "summary": "三大指数收跌，逾4400只个股下跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml"
+      "short_title": "黄金协会看好2027金市上行潜力",
+      "summary": "预计黄金走势非对称，上行空间大",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746459.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "美联储如期加息 暗示继续紧缩",
+      "summary": "加息后市场关注后续政策走向",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746165.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "82.05",
-      "pct": -0.29165147648561074,
-      "trend": "down"
+      "price": "82.92",
+      "pct": 1.1096207779539038,
+      "trend": "up"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,801.42",
-      "pct": 0.113771035790476,
-      "trend": "up"
+      "price": "3,785.65",
+      "pct": -0.4247987795254903,
+      "trend": "down"
     },
     {
       "name": "大连棕榈油",
@@ -119,5 +119,5 @@
       "trend": "down"
     }
   ],
-  "updated_at": "2026-12-09 19:52:19"
+  "updated_at": "2026-12-10 22:45:35"
 }

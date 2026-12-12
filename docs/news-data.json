@@ -1,101 +1,89 @@
 {
-  "title": "MSAI今日新闻｜2026年12月11日 星期五（农历二月初一）｜汕头：阴 17°C",
-  "date_text": "2026年12月11日 星期五（农历二月初一）",
-  "weather_text": "汕头：阴 17°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年12月12日 星期六（农历二月初一）｜汕头：多云 21°C",
+  "date_text": "2026年12月12日 星期六（农历二月初一）",
+  "weather_text": "汕头：多云 21°C",
+  "total_count": 8,
   "hotspots": [
     {
-      "title": "日本浦河近海5.0级地震",
-      "reason": "突发国际地震，影响区域安全",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747233.shtml"
+      "title": "日本防卫预算创新高，导弹进驻",
+      "reason": "日本军事升级引发地区紧张",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml"
     },
     {
-      "title": "日本在北海道部署远程导弹",
-      "reason": "突发军备部署，地区安全紧张",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746758.shtml"
+      "title": "塞尔维亚爆炸致多人伤亡",
+      "reason": "大规模爆炸致数百伤亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
     },
     {
-      "title": "美股全线走低跌超3%",
-      "reason": "金融波动显著，全球市场受挤压",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34673312"
+      "title": "中国智能传感器加速AI赛道",
+      "reason": "传感技术推动AI新应用",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "日本浦河近海5.0级地震",
-      "summary": "日本浦河近海发生5.0级地震，暂无人员伤亡报告",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747233.shtml"
+      "short_title": "日本防卫预算创新 高速导弹进驻",
+      "summary": "日本防卫开支创历史新高，远程导弹陆续部署。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "日本在北海道部署远程导弹",
-      "summary": "日本正式在北海道部署远程导弹，引发地区安全关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746758.shtml"
+      "short_title": "塞尔维亚爆炸致7死1300伤",
+      "summary": "塞尔维亚军工厂爆炸，死亡7人，伤者逾千。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "国家队公益服务进牡丹江",
-      "summary": "中国国家队公益服务大行动走进黑龙江牡丹江",
-      "link": "https://www.chinanews.com.cn/ty/2026/12-11/10747237.shtml"
+      "short_title": "2027经济规划聚焦三农",
+      "summary": "2027年经济工作将巩固三农基础，提升发展信心。",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "首批俄马抵达绥芬河",
-      "summary": "黑龙江首批俄罗斯进境马匹抵达绥芬河口岸",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747240.shtml"
+      "short_title": "商务部约谈美车企表明立场",
+      "summary": "商务部约谈通用等美车企，警示勿损中美经贸关系。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "美政府关门倒计时",
-      "summary": "美国政府面临关门危机，参议院争分夺秒",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746854.shtml"
+      "short_title": "明年经济工作重点多维解读",
+      "summary": "多角度分析明年经济工作要抓的关键问题。",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "京津冀AI教学大赛启动",
-      "summary": "京津冀职业院校教师AI+教学能力大赛在天津启动",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-11/10747242.shtml"
+      "short_title": "惠普推出Z2 Mini G3a工作站",
+      "summary": "新款迷你工作站最高配AMD锐龙AI，内存达192GB...",
+      "link": "https://www.ithome.com/1/041/033.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "北京怀柔发布AI元数空间",
-      "summary": "北京怀柔科学城推出人工智能元数空间打造数据富矿",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747210.shtml"
+      "short_title": "中国智能传感器加速AI赛道",
+      "summary": "从单一感知到感算一体，传感器助力AI新应用。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "菲律宾比索再创新低",
-      "summary": "菲律宾比索对美元汇率盘中再创新低",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-11/10747230.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "美股全线下跌超3%",
-      "summary": "道指、纳指跌超3%，存储芯片股重挫",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34673312"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "大摩称美联储将连加三次",
-      "summary": "大摩预计美联储明年初将连续三次加息",
-      "link": "https://www.cls.cn/detail/2559267"
+      "short_title": "美媒称中国加入世贸美国受益",
+      "summary": "美国媒体指出，中国加入世贸对美经济有利。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "76.39",
-      "pct": -6.73910389451837,
+      "price": "76.95",
+      "pct": -6.0554266878280965,
       "trend": "down"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,710.85",
-      "pct": -0.9330450104116683,
-      "trend": "down"
+      "price": "3,753.40",
+      "pct": 0.2028939078434489,
+      "trend": "up"
     },
     {
       "name": "大连棕榈油",
@@ -119,5 +107,5 @@
       "trend": "down"
     }
   ],
-  "updated_at": "2026-12-11 23:36:02"
+  "updated_at": "2026-12-12 22:59:58"
 }

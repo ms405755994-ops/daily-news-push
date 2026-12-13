@@ -1,82 +1,88 @@
 {
-  "title": "MSAI今日新闻｜2026年12月12日 星期六（农历二月初一）｜汕头：多云 21°C",
-  "date_text": "2026年12月12日 星期六（农历二月初一）",
-  "weather_text": "汕头：多云 21°C",
-  "total_count": 8,
+  "title": "MSAI今日新闻｜2026年12月13日 星期日（农历二月初一）｜汕头：晴 19°C",
+  "date_text": "2026年12月13日 星期日（农历二月初一）",
+  "weather_text": "汕头：晴 19°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "日本防卫预算创新高，导弹进驻",
-      "reason": "日本军事升级引发地区紧张",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml"
+      "title": "塞尔维亚军工厂爆炸致死",
+      "reason": "重大国际安全事故",
+      "link": "https://news.cnr.cn/sq/20261213/t20261213_527901983.shtml"
     },
     {
-      "title": "塞尔维亚爆炸致多人伤亡",
-      "reason": "大规模爆炸致数百伤亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
+      "title": "特拉维夫新政府示威",
+      "reason": "以色列政治动荡升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
     },
     {
-      "title": "中国智能传感器加速AI赛道",
-      "reason": "传感技术推动AI新应用",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml"
+      "title": "萨尔马特导弹投入值班",
+      "reason": "俄军新型导弹正式使用",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "日本防卫预算创新 高速导弹进驻",
-      "summary": "日本防卫开支创历史新高，远程导弹陆续部署。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml"
+      "short_title": "塞尔维亚军工厂爆炸致11死",
+      "summary": "爆炸致11人死亡，20余名中国员工受伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "塞尔维亚爆炸致7死1300伤",
-      "summary": "塞尔维亚军工厂爆炸，死亡7人，伤者逾千。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
+      "short_title": "以色列特拉维夫示威冲突",
+      "summary": "支持与反对新政府的示威在特拉维夫同步爆发",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "2027经济规划聚焦三农",
-      "summary": "2027年经济工作将巩固三农基础，提升发展信心。",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml"
+      "short_title": "央经会提案值得关注",
+      "summary": "专家解读会议重点，聚焦经济转型与创新",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10748001.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "商务部约谈美车企表明立场",
-      "summary": "商务部约谈通用等美车企，警示勿损中美经贸关系。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml"
+      "short_title": "金华加速机器人产业",
+      "summary": "聚才强链产研协同，助力机器人快速发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "明年经济工作重点多维解读",
-      "summary": "多角度分析明年经济工作要抓的关键问题。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml"
+      "short_title": "四足机器人亮相航展",
+      "summary": "断联环境下自主决策，展示前沿技术",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747898.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "惠普推出Z2 Mini G3a工作站",
-      "summary": "新款迷你工作站最高配AMD锐龙AI，内存达192GB...",
-      "link": "https://www.ithome.com/1/041/033.htm"
-    },
-    {
-      "category": "AI重点",
-      "short_title": "中国智能传感器加速AI赛道",
-      "summary": "从单一感知到感算一体，传感器助力AI新应用。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml"
+      "short_title": "AIGC微短剧破圈海外",
+      "summary": "三国人物闯浦东，AI内容营销实现全球传播",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747831.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美媒称中国加入世贸美国受益",
-      "summary": "美国媒体指出，中国加入世贸对美经济有利。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml"
+      "short_title": "美中期选举众议院格局",
+      "summary": "美媒称选举尘埃落定，众议院党派席位已定",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747988.shtml"
+    },
+    {
+      "category": "国际/宏观重点",
+      "short_title": "普京称萨尔马特导弹值班",
+      "summary": "最新导弹已投入战斗值班，提升俄军作战能力",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "美经济学家称中国成就前所未有",
+      "summary": "美国专家高度评价中国经济发展成果",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-13/10748009.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "76.95",
-      "pct": -6.0554266878280965,
-      "trend": "down"
+      "price": "76.55",
+      "pct": 0.0,
+      "trend": "flat"
     },
     {
       "name": "COMEX黄金",
@@ -107,5 +113,5 @@
       "trend": "down"
     }
   ],
-  "updated_at": "2026-12-12 22:59:58"
+  "updated_at": "2026-12-13 21:44:54"
 }

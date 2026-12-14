@@ -1,95 +1,95 @@
 {
-  "title": "MSAI今日新闻｜2026年12月13日 星期日（农历二月初一）｜汕头：晴 19°C",
-  "date_text": "2026年12月13日 星期日（农历二月初一）",
-  "weather_text": "汕头：晴 19°C",
+  "title": "MSAI今日新闻｜2026年12月14日 星期一（农历二月初一）｜汕头：阴 18°C",
+  "date_text": "2026年12月14日 星期一（农历二月初一）",
+  "weather_text": "汕头：阴 18°C",
   "total_count": 9,
   "hotspots": [
     {
-      "title": "塞尔维亚军工厂爆炸致死",
-      "reason": "重大国际安全事故",
-      "link": "https://news.cnr.cn/sq/20261213/t20261213_527901983.shtml"
+      "title": "俄罗斯节日停火安排",
+      "reason": "节日期间多次停火，影响局势",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml"
     },
     {
-      "title": "特拉维夫新政府示威",
-      "reason": "以色列政治动荡升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
+      "title": "甘肃会宁5.8级地震",
+      "reason": "致60人遇难，伤员救治中",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml"
     },
     {
-      "title": "萨尔马特导弹投入值班",
-      "reason": "俄军新型导弹正式使用",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml"
+      "title": "OpenAI在美建数据中心",
+      "reason": "AI算力扩张受关注",
+      "link": "https://www.ithome.com/1/041/779.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "塞尔维亚军工厂爆炸致11死",
-      "summary": "爆炸致11人死亡，20余名中国员工受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml"
+      "short_title": "俄罗斯节日停火安排公布",
+      "summary": "俄防部公布节日期间三次停火计划。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "以色列特拉维夫示威冲突",
-      "summary": "支持与反对新政府的示威在特拉维夫同步爆发",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
+      "short_title": "甘肃会宁5.8级地震致60亡",
+      "summary": "地震造成60人死亡，142人受伤。",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "央经会提案值得关注",
-      "summary": "专家解读会议重点，聚焦经济转型与创新",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10748001.shtml"
+      "short_title": "中央经济工作会议强调现代化",
+      "summary": "会议号召干部砥砺奋进，推进中国式现代化。",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "金华加速机器人产业",
-      "summary": "聚才强链产研协同，助力机器人快速发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml"
+      "short_title": "1.3万件救灾物资抵甘肃宁夏",
+      "summary": "中央调拨1.3万件物资支援地震灾区。",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "四足机器人亮相航展",
-      "summary": "断联环境下自主决策，展示前沿技术",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747898.shtml"
+      "short_title": "北京人形机器人出货量全国第一",
+      "summary": "今年北京人形机器人销量居全国首位。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AIGC微短剧破圈海外",
-      "summary": "三国人物闯浦东，AI内容营销实现全球传播",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747831.shtml"
+      "short_title": "贾跃亭称AI递归冲击车企",
+      "summary": "他预言三年内95%车企或将消失。",
+      "link": "https://www.ithome.com/1/041/361.htm"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "OpenAI在得州租地建数据中心",
+      "summary": "公司已租地准备在德州建设新数据中心。",
+      "link": "https://www.ithome.com/1/041/779.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美中期选举众议院格局",
-      "summary": "美媒称选举尘埃落定，众议院党派席位已定",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747988.shtml"
+      "short_title": "伊朗打击科威特美军基地",
+      "summary": "伊朗强调控制霍尔木兹海峡安全。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748533.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "普京称萨尔马特导弹值班",
-      "summary": "最新导弹已投入战斗值班，提升俄军作战能力",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "美经济学家称中国成就前所未有",
-      "summary": "美国专家高度评价中国经济发展成果",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-13/10748009.shtml"
+      "short_title": "美学者呼吁美中合作惠及世界",
+      "summary": "他认为元首外交不可替代，期待合作。",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "76.55",
-      "pct": 0.0,
+      "price": "价格待更新",
+      "pct": null,
       "trend": "flat"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,753.40",
-      "pct": 0.2028939078434489,
-      "trend": "up"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "大连棕榈油",
@@ -101,17 +101,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "7,287.00",
-      "pct": -0.03,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "8,072.00",
-      "pct": -0.26,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-13 21:44:54"
+  "updated_at": "2026-12-14 22:44:21"
 }

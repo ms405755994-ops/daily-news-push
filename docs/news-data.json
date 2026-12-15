@@ -1,79 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年12月14日 星期一（农历二月初一）｜汕头：阴 18°C",
-  "date_text": "2026年12月14日 星期一（农历二月初一）",
-  "weather_text": "汕头：阴 18°C",
-  "total_count": 9,
+  "title": "MSAI今日新闻｜2026年12月16日 星期三（农历二月初一）｜汕头：阴 17°C",
+  "date_text": "2026年12月16日 星期三（农历二月初一）",
+  "weather_text": "汕头：阴 17°C",
+  "total_count": 11,
   "hotspots": [
     {
-      "title": "俄罗斯节日停火安排",
-      "reason": "节日期间多次停火，影响局势",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml"
+      "title": "甘肃会宁地震见闻",
+      "reason": "会宁强震，救援保障有序",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749364.shtml"
     },
     {
-      "title": "甘肃会宁5.8级地震",
-      "reason": "致60人遇难，伤员救治中",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml"
+      "title": "古特雷斯告别演说",
+      "reason": "联合国秘书长离任，全球关注",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml"
     },
     {
-      "title": "OpenAI在美建数据中心",
-      "reason": "AI算力扩张受关注",
-      "link": "https://www.ithome.com/1/041/779.htm"
+      "title": "甲骨文提前交付OpenAI中心",
+      "reason": "OpenAI超级数据中心提前交付",
+      "link": "https://www.ithome.com/1/042/490.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "俄罗斯节日停火安排公布",
-      "summary": "俄防部公布节日期间三次停火计划。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml"
+      "short_title": "甘肃会宁地震震中见闻",
+      "summary": "受灾民众生活保障有序，救援工作顺利进行",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749364.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "甘肃会宁5.8级地震致60亡",
-      "summary": "地震造成60人死亡，142人受伤。",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml"
+      "short_title": "古特雷斯告别演说",
+      "summary": "联合国秘书长离任，强调全球冲突上升",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "中央经济工作会议强调现代化",
-      "summary": "会议号召干部砥砺奋进，推进中国式现代化。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml"
+      "short_title": "中国坚守多边贸易",
+      "summary": "推动开放型世界经济，发挥引领作用",
+      "link": "https://news.cctv.com/2026/12/15/ARTIfNu2PooqRDEwN2ZaArou261215.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "1.3万件救灾物资抵甘肃宁夏",
-      "summary": "中央调拨1.3万件物资支援地震灾区。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml"
+      "short_title": "G20美国观察：AI驱动制造回流",
+      "summary": "AI热潮下，制造业成本与资源成焦点",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34701786"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "北京人形机器人出货量全国第一",
-      "summary": "今年北京人形机器人销量居全国首位。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml"
+      "short_title": "苹果发布visionOS Beta",
+      "summary": "开发者预览版上线，提升沉浸式体验",
+      "link": "https://www.ithome.com/1/042/521.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "贾跃亭称AI递归冲击车企",
-      "summary": "他预言三年内95%车企或将消失。",
-      "link": "https://www.ithome.com/1/041/361.htm"
+      "short_title": "HAIC2026展示光合AI全栈方案",
+      "summary": "北京会议呈现创新计算平台，助力产业升级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "OpenAI在得州租地建数据中心",
-      "summary": "公司已租地准备在德州建设新数据中心。",
-      "link": "https://www.ithome.com/1/041/779.htm"
+      "short_title": "甲骨文交付OpenAI超级数据中心",
+      "summary": "预计2028财年下半年现金流转正",
+      "link": "https://www.ithome.com/1/042/490.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "伊朗打击科威特美军基地",
-      "summary": "伊朗强调控制霍尔木兹海峡安全。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748533.shtml"
+      "short_title": "沙特推进F-35采购",
+      "summary": "可能成为中东第二个F-35使用国",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美学者呼吁美中合作惠及世界",
-      "summary": "他认为元首外交不可替代，期待合作。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml"
+      "short_title": "俄罗斯学者倡全球南方治理",
+      "summary": "呼吁提升全球南方在经济治理中的话语权",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "2026年11月我国经济运行平稳",
+      "summary": "经济总体向好，创新与优化同步推进",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749292.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "广东2030产业链韧性提升计划",
+      "summary": "明确目标提升供应链韧性，促进高质量发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749284.shtml"
     }
   ],
   "futures": [
@@ -113,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-14 22:44:21"
+  "updated_at": "2026-12-16 03:46:06"
 }

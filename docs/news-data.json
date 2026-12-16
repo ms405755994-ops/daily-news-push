@@ -1,91 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年12月16日 星期三（农历二月初一）｜汕头：阴 17°C",
+  "title": "MSAI今日新闻｜2026年12月16日 星期三（农历二月初一）｜汕头：阴 19°C",
   "date_text": "2026年12月16日 星期三（农历二月初一）",
-  "weather_text": "汕头：阴 17°C",
+  "weather_text": "汕头：阴 19°C",
   "total_count": 11,
   "hotspots": [
     {
-      "title": "甘肃会宁地震见闻",
-      "reason": "会宁强震，救援保障有序",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749364.shtml"
+      "title": "俄乌换3404名战俘",
+      "reason": "规模最大 战俘互换",
+      "link": "https://www.voachinese.com/a/russia-ukraine-set-to-swap-3-404-prisoners-in-largest-exchange-of-the-war-20261215/8235277.html"
     },
     {
-      "title": "古特雷斯告别演说",
-      "reason": "联合国秘书长离任，全球关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml"
+      "title": "印度东部煤矿爆炸致7死",
+      "reason": "突发矿难 7人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml"
     },
     {
-      "title": "甲骨文提前交付OpenAI中心",
-      "reason": "OpenAI超级数据中心提前交付",
-      "link": "https://www.ithome.com/1/042/490.htm"
+      "title": "零关税助非洲现代化",
+      "reason": "突发贸易政策 新机遇",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "甘肃会宁地震震中见闻",
-      "summary": "受灾民众生活保障有序，救援工作顺利进行",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749364.shtml"
+      "short_title": "俄乌将换3404名战俘",
+      "summary": "俄乌互换3404名战俘，创规模最大。",
+      "link": "https://www.voachinese.com/a/russia-ukraine-set-to-swap-3-404-prisoners-in-largest-exchange-of-the-war-20261215/8235277.html"
     },
     {
       "category": "突发新闻",
-      "short_title": "古特雷斯告别演说",
-      "summary": "联合国秘书长离任，强调全球冲突上升",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "中国坚守多边贸易",
-      "summary": "推动开放型世界经济，发挥引领作用",
-      "link": "https://news.cctv.com/2026/12/15/ARTIfNu2PooqRDEwN2ZaArou261215.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "G20美国观察：AI驱动制造回流",
-      "summary": "AI热潮下，制造业成本与资源成焦点",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34701786"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "苹果发布visionOS Beta",
-      "summary": "开发者预览版上线，提升沉浸式体验",
-      "link": "https://www.ithome.com/1/042/521.htm"
+      "short_title": "印度东部煤矿爆炸致7死",
+      "summary": "印度东部煤矿爆炸致7人死亡，救援进行中。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "HAIC2026展示光合AI全栈方案",
-      "summary": "北京会议呈现创新计算平台，助力产业升级",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml"
+      "short_title": "职场74%自费用AI，科学家月薪13...",
+      "summary": "74%职场人自费使用AI，科学家月薪13.5万居首。",
+      "link": "https://www.ithome.com/1/043/035.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "甲骨文交付OpenAI超级数据中心",
-      "summary": "预计2028财年下半年现金流转正",
-      "link": "https://www.ithome.com/1/042/490.htm"
+      "short_title": "资管大模型指南沪发布，聚焦AI防控",
+      "summary": "资管大模型指南在沪发布，强调AI风险防控。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "沙特推进F-35采购",
-      "summary": "可能成为中东第二个F-35使用国",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml"
+      "short_title": "南非11月通胀升至5.4%创三年新高",
+      "summary": "南非11月通胀升至5.4%，创近三年最高水平。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "俄罗斯学者倡全球南方治理",
-      "summary": "呼吁提升全球南方在经济治理中的话语权",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml"
+      "short_title": "巴西农牧业出口1646亿美元",
+      "summary": "巴西农牧业出口达1646亿美元，增长显著。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "2026年11月我国经济运行平稳",
-      "summary": "经济总体向好，创新与优化同步推进",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749292.shtml"
+      "short_title": "服务消费升温，带动就业岗位扩大",
+      "summary": "服务消费升温，推动就业岗位大幅增加。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749936.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "广东2030产业链韧性提升计划",
-      "summary": "明确目标提升供应链韧性，促进高质量发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749284.shtml"
+      "short_title": "全面零关税助力非洲现代化",
+      "summary": "全面零关税为非洲现代化提供新机遇，合作前景广阔。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "习近平会见欧盟及德英法三国领导人",
+      "summary": "习近平会见欧盟及德英法三国领导人，深化多边合作。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "宋庆龄基金会理事会工作综述",
+      "summary": "宋庆龄基金会第八届理事会工作综述，凝聚力量启航未来。",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749935.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "美国兽医与熊猫情缘25年",
+      "summary": "美国兽医与熊猫情缘25年，跨越山海续写友谊。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml"
     }
   ],
   "futures": [
@@ -125,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-16 03:46:06"
+  "updated_at": "2026-12-16 19:52:56"
 }

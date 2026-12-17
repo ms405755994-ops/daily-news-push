@@ -1,107 +1,107 @@
 {
-  "title": "MSAI今日新闻｜2026年12月16日 星期三（农历二月初一）｜汕头：阴 19°C",
-  "date_text": "2026年12月16日 星期三（农历二月初一）",
-  "weather_text": "汕头：阴 19°C",
+  "title": "MSAI今日新闻｜2026年12月17日 星期四（农历二月初一）｜汕头：多云 23°C",
+  "date_text": "2026年12月17日 星期四（农历二月初一）",
+  "weather_text": "汕头：多云 23°C",
   "total_count": 11,
   "hotspots": [
     {
-      "title": "俄乌换3404名战俘",
-      "reason": "规模最大 战俘互换",
-      "link": "https://www.voachinese.com/a/russia-ukraine-set-to-swap-3-404-prisoners-in-largest-exchange-of-the-war-20261215/8235277.html"
+      "title": "伊朗称油轮在霍尔木兹海峡爆炸",
+      "reason": "对霍尔木兹海峡油轮爆炸，涉及中东能源安全。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml"
     },
     {
-      "title": "印度东部煤矿爆炸致7死",
-      "reason": "突发矿难 7人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml"
+      "title": "以军炮击联合国驻地致4死",
+      "reason": "以军炮击联合国驻地致死，叙利亚指责局势升级。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml"
     },
     {
-      "title": "零关税助非洲现代化",
-      "reason": "突发贸易政策 新机遇",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml"
+      "title": "英国11月CPI涨3.6% 加息...",
+      "reason": "英国CPI上升3.6%，市场担忧加息影响。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "俄乌将换3404名战俘",
-      "summary": "俄乌互换3404名战俘，创规模最大。",
-      "link": "https://www.voachinese.com/a/russia-ukraine-set-to-swap-3-404-prisoners-in-largest-exchange-of-the-war-20261215/8235277.html"
+      "short_title": "伊朗称霍尔木兹海峡4艘油轮爆炸",
+      "summary": "伊朗宣布海峡通行管控进入新阶段",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "印度东部煤矿爆炸致7死",
-      "summary": "印度东部煤矿爆炸致7人死亡，救援进行中。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml"
+      "short_title": "以军炮击联合国驻地致4人死亡",
+      "summary": "叙利亚谴责局势升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "巴黎召开反弹道导弹联盟会议",
+      "summary": "多国聚焦导弹防御合作",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "地震救援：路断信号失联络难",
+      "summary": "救援队探索新方式确定优先区",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750253.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "日本安保政策转向引舆论关注",
+      "summary": "国际观察警示安全风险上升",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10750025.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "职场74%自费用AI，科学家月薪13...",
-      "summary": "74%职场人自费使用AI，科学家月薪13.5万居首。",
-      "link": "https://www.ithome.com/1/043/035.htm"
+      "short_title": "浙江打造AI创新发展高地",
+      "summary": "从算力池到千行百业全覆盖",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "资管大模型指南沪发布，聚焦AI防控",
-      "summary": "资管大模型指南在沪发布，强调AI风险防控。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml"
+      "short_title": "货拉拉Agent覆盖下单到撮合",
+      "summary": "技术总监称已渗透核心环节",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750188.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "南非11月通胀升至5.4%创三年新高",
-      "summary": "南非11月通胀升至5.4%，创近三年最高水平。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml"
+      "short_title": "英国11月CPI同比涨3.6%",
+      "summary": "市场预期央行仍可能加息",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "巴西农牧业出口1646亿美元",
-      "summary": "巴西农牧业出口达1646亿美元，增长显著。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml"
+      "short_title": "柬埔寨预计2027年增长4.8%",
+      "summary": "首相乐观预测经济前景",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750084.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "服务消费升温，带动就业岗位扩大",
-      "summary": "服务消费升温，推动就业岗位大幅增加。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749936.shtml"
+      "short_title": "中国人寿获金标杆等多项荣誉",
+      "summary": "彰显新金融竞争力",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "全面零关税助力非洲现代化",
-      "summary": "全面零关税为非洲现代化提供新机遇，合作前景广阔。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "习近平会见欧盟及德英法三国领导人",
-      "summary": "习近平会见欧盟及德英法三国领导人，深化多边合作。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "宋庆龄基金会理事会工作综述",
-      "summary": "宋庆龄基金会第八届理事会工作综述，凝聚力量启航未来。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749935.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "美国兽医与熊猫情缘25年",
-      "summary": "美国兽医与熊猫情缘25年，跨越山海续写友谊。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml"
+      "short_title": "A股开盘超3300只个股飘红",
+      "summary": "三大指数集体高开",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "79.58",
+      "pct": 2.1041827046445993,
+      "trend": "up"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "3,701.90",
+      "pct": 1.7340881609321728,
+      "trend": "up"
     },
     {
       "name": "大连棕榈油",
@@ -113,17 +113,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "7,287.00",
+      "pct": -0.03,
+      "trend": "down"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "8,072.00",
+      "pct": -0.26,
+      "trend": "down"
     }
   ],
-  "updated_at": "2026-12-16 19:52:56"
+  "updated_at": "2026-12-17 14:25:37"
 }

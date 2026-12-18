@@ -1,107 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月17日 星期四（农历二月初一）｜汕头：多云 23°C",
-  "date_text": "2026年12月17日 星期四（农历二月初一）",
-  "weather_text": "汕头：多云 23°C",
-  "total_count": 11,
+  "title": "MSAI今日新闻｜2026年12月18日 星期五（农历二月初一）｜汕头：阴 21°C",
+  "date_text": "2026年12月18日 星期五（农历二月初一）",
+  "weather_text": "汕头：阴 21°C",
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "伊朗称油轮在霍尔木兹海峡爆炸",
-      "reason": "对霍尔木兹海峡油轮爆炸，涉及中东能源安全。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml"
+      "title": "A股午评：超2800只个股上涨",
+      "reason": "A股市场大幅波动，超2800只涨",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml"
     },
     {
-      "title": "以军炮击联合国驻地致4死",
-      "reason": "以军炮击联合国驻地致死，叙利亚指责局势升级。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml"
+      "title": "海南自贸港封关一年成效显著",
+      "reason": "自贸港零关税政策成效显著",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml"
     },
     {
-      "title": "英国11月CPI涨3.6% 加息...",
-      "reason": "英国CPI上升3.6%，市场担忧加息影响。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
+      "title": "《科学》评2026AI数学革命",
+      "reason": "数学AI革命获《科学》年度首位",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "伊朗称霍尔木兹海峡4艘油轮爆炸",
-      "summary": "伊朗宣布海峡通行管控进入新阶段",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml"
+      "short_title": "A股午评 超2800股上涨",
+      "summary": "沪指小幅上扬，餐饮旅游等板块领涨",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "以军炮击联合国驻地致4人死亡",
-      "summary": "叙利亚谴责局势升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml"
+      "short_title": "海南自贸港封关一年成效显现",
+      "summary": "零关税货值同比增34.2%，贸易活跃",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "巴黎召开反弹道导弹联盟会议",
-      "summary": "多国聚焦导弹防御合作",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml"
+      "short_title": "九部门发布人形机器人标准",
+      "summary": "2026版指南推动产业规范化发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "地震救援：路断信号失联络难",
-      "summary": "救援队探索新方式确定优先区",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750253.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "日本安保政策转向引舆论关注",
-      "summary": "国际观察警示安全风险上升",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10750025.shtml"
+      "short_title": "努比亚Z90渲染图首曝光",
+      "summary": "搭载骁龙8至尊版芯片和7100mAh大电池",
+      "link": "https://www.ithome.com/1/043/984.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "浙江打造AI创新发展高地",
-      "summary": "从算力池到千行百业全覆盖",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml"
+      "short_title": "OpenCode改用Rust性能百倍",
+      "summary": "开源AI编程工具桌面版性能最高提升100倍",
+      "link": "https://www.ithome.com/1/043/988.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "货拉拉Agent覆盖下单到撮合",
-      "summary": "技术总监称已渗透核心环节",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750188.shtml"
+      "short_title": "《科学》AI数学革命获首位",
+      "summary": "2026年十大科学突破首位为AI数学革命",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "英国11月CPI同比涨3.6%",
-      "summary": "市场预期央行仍可能加息",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
+      "short_title": "美国30年期房贷利率降至7.15%",
+      "summary": "创5周新低，或刺激美国房市需求",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "柬埔寨预计2027年增长4.8%",
-      "summary": "首相乐观预测经济前景",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750084.shtml"
+      "short_title": "泽连斯基邀以总理访乌克兰",
+      "summary": "双方通话强调加强双边合作",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750900.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "中国人寿获金标杆等多项荣誉",
-      "summary": "彰显新金融竞争力",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml"
+      "short_title": "现货黄金重返3700美元关口",
+      "summary": "金价强势上涨，逼近历史高位",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750853.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股开盘超3300只个股飘红",
-      "summary": "三大指数集体高开",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750115.shtml"
+      "short_title": "伊朗外长称伊美仍保持信息交换",
+      "summary": "双方虽无实质谈判，但信息共享持续",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "79.58",
-      "pct": 2.1041827046445993,
-      "trend": "up"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,701.90",
-      "pct": 1.7340881609321728,
-      "trend": "up"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "大连棕榈油",
@@ -113,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "7,287.00",
-      "pct": -0.03,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "8,072.00",
-      "pct": -0.26,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-17 14:25:37"
+  "updated_at": "2026-12-18 13:46:40"
 }

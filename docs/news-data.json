@@ -1,85 +1,73 @@
 {
-  "title": "MSAI今日新闻｜2026年12月18日 星期五（农历二月初一）｜汕头：阴 21°C",
-  "date_text": "2026年12月18日 星期五（农历二月初一）",
-  "weather_text": "汕头：阴 21°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年12月19日 星期六（农历二月初一）｜汕头：阴 18°C",
+  "date_text": "2026年12月19日 星期六（农历二月初一）",
+  "weather_text": "汕头：阴 18°C",
+  "total_count": 8,
   "hotspots": [
     {
-      "title": "A股午评：超2800只个股上涨",
-      "reason": "A股市场大幅波动，超2800只涨",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml"
+      "title": "塞尔维亚军工厂爆炸致16人死亡",
+      "reason": "突发国际军工安全事故",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml"
     },
     {
-      "title": "海南自贸港封关一年成效显著",
-      "reason": "自贸港零关税政策成效显著",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml"
+      "title": "日本北海道突发7.2级地震",
+      "reason": "突发国际强震，可能波及地区",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml"
     },
     {
-      "title": "《科学》评2026AI数学革命",
-      "reason": "数学AI革命获《科学》年度首位",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml"
+      "title": "美联储官员预2027加息，AI变...",
+      "reason": "金融波动关注，AI影响通胀",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34733530"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "A股午评 超2800股上涨",
-      "summary": "沪指小幅上扬，餐饮旅游等板块领涨",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml"
+      "short_title": "塞尔维亚军工厂爆炸致16人死亡",
+      "summary": "事故已致16人遇难，现场救援仍在进行",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "海南自贸港封关一年成效显现",
-      "summary": "零关税货值同比增34.2%，贸易活跃",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "九部门发布人形机器人标准",
-      "summary": "2026版指南推动产业规范化发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "努比亚Z90渲染图首曝光",
-      "summary": "搭载骁龙8至尊版芯片和7100mAh大电池",
-      "link": "https://www.ithome.com/1/043/984.htm"
+      "short_title": "日本北海道突发7.2级地震",
+      "summary": "地震震源深约10公里，暂无人员伤亡报告",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "OpenCode改用Rust性能百倍",
-      "summary": "开源AI编程工具桌面版性能最高提升100倍",
-      "link": "https://www.ithome.com/1/043/988.htm"
+      "short_title": "美国AI“大厂病”频繁请示",
+      "summary": "AI系统一天请示6万余次，马斯克批评添乱",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "《科学》AI数学革命获首位",
-      "summary": "2026年十大科学突破首位为AI数学革命",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml"
+      "short_title": "夸克SVIP年末特惠8.5元",
+      "summary": "AI助手管理网盘，月费低于双十一促销",
+      "link": "https://www.ithome.com/1/044/467.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美国30年期房贷利率降至7.15%",
-      "summary": "创5周新低，或刺激美国房市需求",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml"
-    },
-    {
-      "category": "国际/宏观重点",
-      "short_title": "泽连斯基邀以总理访乌克兰",
-      "summary": "双方通话强调加强双边合作",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750900.shtml"
+      "short_title": "巴西再赴华发行人民币债券",
+      "summary": "巴西计划在华发行新一轮人民币债，提升融资多元化",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "现货黄金重返3700美元关口",
-      "summary": "金价强势上涨，逼近历史高位",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750853.shtml"
+      "short_title": "美联储官员预测2027继续加息",
+      "summary": "多位官员称明年仍将上调利率，AI投资成新变量",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34733530"
     },
     {
-      "category": "金融重点",
-      "short_title": "伊朗外长称伊美仍保持信息交换",
-      "summary": "双方虽无实质谈判，但信息共享持续",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml"
+      "category": "今日三大新闻",
+      "short_title": "摩洛哥博主北京感受多元中国",
+      "summary": "网红苏子安称文字不足以认识中国，亲身体验更鲜活",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "川西深山“黑色黄金”引关注",
+      "summary": "探访川西金矿，揭示稀有金属对农业新价值",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml"
     }
   ],
   "futures": [
@@ -119,5 +107,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-18 13:46:40"
+  "updated_at": "2026-12-19 13:37:26"
 }

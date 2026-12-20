@@ -1,73 +1,85 @@
 {
-  "title": "MSAI今日新闻｜2026年12月19日 星期六（农历二月初一）｜汕头：阴 18°C",
-  "date_text": "2026年12月19日 星期六（农历二月初一）",
-  "weather_text": "汕头：阴 18°C",
-  "total_count": 8,
+  "title": "MSAI今日新闻｜2026年12月20日 星期日（农历二月初一）｜汕头：阴 12°C",
+  "date_text": "2026年12月20日 星期日（农历二月初一）",
+  "weather_text": "汕头：阴 12°C",
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "塞尔维亚军工厂爆炸致16人死亡",
-      "reason": "突发国际军工安全事故",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml"
+      "title": "美国空军学院枪击案 嫌疑人死亡",
+      "reason": "美国校园枪击突发，嫌疑人已死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml"
     },
     {
-      "title": "日本北海道突发7.2级地震",
-      "reason": "突发国际强震，可能波及地区",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml"
+      "title": "胡塞武装威胁袭击沙特红海港口",
+      "reason": "胡塞武装威胁沙特红海港口安全",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml"
     },
     {
-      "title": "美联储官员预2027加息，AI变...",
-      "reason": "金融波动关注，AI影响通胀",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34733530"
+      "title": "赛迪：中国AI产业规模达2.1万...",
+      "reason": "赛迪预测AI产业规模突破2万亿元",
+      "link": "https://www.ithome.com/1/044/694.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "塞尔维亚军工厂爆炸致16人死亡",
-      "summary": "事故已致16人遇难，现场救援仍在进行",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml"
+      "short_title": "莫斯科餐厅火灾138人被困",
+      "summary": "138人在场，66名儿童受伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751888.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "日本北海道突发7.2级地震",
-      "summary": "地震震源深约10公里，暂无人员伤亡报告",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml"
+      "short_title": "美空军学院枪击 嫌疑人已死",
+      "summary": "枪击案致警察重伤，嫌疑人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "美国AI“大厂病”频繁请示",
-      "summary": "AI系统一天请示6万余次，马斯克批评添乱",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml"
+      "short_title": "赛迪：中国AI产业规模2.1万亿元",
+      "summary": "AI核心产业规模预计达2.1万亿元",
+      "link": "https://www.ithome.com/1/044/694.htm"
     },
     {
       "category": "AI重点",
-      "short_title": "夸克SVIP年末特惠8.5元",
-      "summary": "AI助手管理网盘，月费低于双十一促销",
-      "link": "https://www.ithome.com/1/044/467.htm"
+      "short_title": "美AI家庭翻番 2/3选ChatGP...",
+      "summary": "美国AI付费家庭占比翻番，超三分之二使用ChatGP...",
+      "link": "https://www.ithome.com/1/044/691.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "巴西再赴华发行人民币债券",
-      "summary": "巴西计划在华发行新一轮人民币债，提升融资多元化",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml"
+      "short_title": "特朗普称不向中国卖芯片荒唐",
+      "summary": "特朗普批评美国芯片禁售中国政策",
+      "link": "https://www.ithome.com/1/044/680.htm"
+    },
+    {
+      "category": "国际/宏观重点",
+      "short_title": "土耳其5.5级地震 震源深10千米",
+      "summary": "土耳其发生5.5级地震，震源深10千米",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "美联储官员预测2027继续加息",
-      "summary": "多位官员称明年仍将上调利率，AI投资成新变量",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34733530"
+      "short_title": "泉州对中亚五国进出口增27.3%",
+      "summary": "前11个月泉州对中亚五国进出口值同比增长27.3%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751928.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "摩洛哥博主北京感受多元中国",
-      "summary": "网红苏子安称文字不足以认识中国，亲身体验更鲜活",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml"
+      "short_title": "眉山10公里赛男女纪录双破",
+      "summary": "眉山10公里精英赛男女全国纪录双双刷新",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-20/10751919.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "川西深山“黑色黄金”引关注",
-      "summary": "探访川西金矿，揭示稀有金属对农业新价值",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml"
+      "short_title": "杭州人工智能产业协会成立",
+      "summary": "人工智能产业科协在杭州正式成立",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "胡塞武装威胁沙特红海港口",
+      "summary": "也门胡塞武装称将袭击沙特所有红海港口",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml"
     }
   ],
   "futures": [
@@ -107,5 +119,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-19 13:37:26"
+  "updated_at": "2026-12-20 13:30:38"
 }

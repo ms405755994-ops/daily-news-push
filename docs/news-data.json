@@ -1,101 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月23日 星期三（农历二月初一）｜汕头：阴 24°C",
-  "date_text": "2026年12月23日 星期三（农历二月初一）",
+  "title": "MSAI今日新闻｜2026年12月24日 星期四（农历二月初一）｜汕头：阴 24°C",
+  "date_text": "2026年12月24日 星期四（农历二月初一）",
   "weather_text": "汕头：阴 24°C",
   "total_count": 10,
   "hotspots": [
     {
-      "title": "日本东京列车脱轨事故",
-      "reason": "突发事故致多人受伤",
-      "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214670.shtml"
+      "title": "俄防部宣布临时停火",
+      "reason": "俄乌冲突出现新转折",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml"
     },
     {
-      "title": "海南自贸港零关税利好",
-      "reason": "封关运作显效，提振贸易",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml"
+      "title": "A股午评：2600股飘红",
+      "reason": "沪指微跌，市场波动加剧",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml"
     },
     {
-      "title": "GPT-6.2 AI攻破路由器",
-      "reason": "少指令高效渗透网络",
-      "link": "https://www.ithome.com/1/046/191.htm"
+      "title": "AI味儿是什么",
+      "reason": "AI技术引发热议",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "东京列车脱轨4人受伤",
-      "summary": "东京列车突发脱轨，已致四名乘客受伤。",
-      "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214670.shtml"
+      "short_title": "俄防部宣布全线临时停火",
+      "summary": "24日至26日特别军事行动全线停火三天",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "伊拉克总理会见美临时代办",
-      "summary": "伊拉克总理就境内袭击与美国临时代办会谈。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753324.shtml"
+      "short_title": "阿富汗对巴基斯坦实施报复空袭",
+      "summary": "阿方称为回应巴基斯坦行动进行空袭",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "消费品以旧换新惠超3亿人",
-      "summary": "2026年以旧换新政策惠及超三亿人次。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753457.shtml"
+      "short_title": "超七成韩游客满意中国旅游",
+      "summary": "最新调查显示韩游客对华旅游满意度高",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "寒假书单助小学生破解AI阅读难",
-      "summary": "专家发布寒假书目，帮助小学生应对AI时代阅读挑战。",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-23/10753417.shtml"
+      "short_title": "消费品以旧换新惠超3亿人次",
+      "summary": "今年政策推动旧换新，受惠人数破3亿",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "特朗普称俄乌圣诞停火生效",
+      "summary": "特朗普期待双方全面履行停火承诺",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI已广泛用于企业贸易部署",
-      "summary": "调查显示AI在内地企业贸易中普及率高。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml"
+      "short_title": "AI味儿到底是什么味儿",
+      "summary": "探讨AI技术的独特风格与影响",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "OpenAI网安AI轻松攻破路由器",
-      "summary": "GPT-6.2 Cyber仅凭指令即可入侵路由器系统...",
-      "link": "https://www.ithome.com/1/046/191.htm"
+      "short_title": "美警试用AI转录效率低",
+      "summary": "AI转录耗时比省时更多，效果不佳",
+      "link": "https://www.ithome.com/1/046/798.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "巴西正式道歉9名华人受迫害",
-      "summary": "巴西就1964年军政时期迫害华人正式致歉。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml"
+      "short_title": "美收紧芯片出口管制成负效应",
+      "summary": "美国限制芯片出口导致产业受损",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "泽连斯基称将获新防空弹药",
-      "summary": "与特朗普通话后，乌克兰预计获新批防空弹药。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml"
+      "short_title": "巴西谴责美对古巴动武言论",
+      "summary": "巴西外交部批评美国威胁古巴",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后超4500只跌绿",
-      "summary": "三大指数集体下跌，超4500只个股收绿。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753396.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "海南自贸港零关税成效显现",
-      "summary": "封关运作带来多重利好，零关税推动贸易。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml"
+      "short_title": "A股午后2600只个股飘红",
+      "summary": "沪指微跌，深指、创业板收涨",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "83.74",
-      "pct": -0.7114062129476031,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,605.00",
-      "pct": -0.06375959859174955,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "大连棕榈油",
@@ -107,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "7,287.00",
-      "pct": -0.03,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "8,072.00",
-      "pct": -0.26,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-23 14:25:24"
+  "updated_at": "2026-12-24 14:34:55"
 }

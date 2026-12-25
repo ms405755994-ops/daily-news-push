@@ -1,85 +1,79 @@
 {
-  "title": "MSAI今日新闻｜2026年12月24日 星期四（农历二月初一）｜汕头：阴 24°C",
-  "date_text": "2026年12月24日 星期四（农历二月初一）",
-  "weather_text": "汕头：阴 24°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年12月25日 星期五（农历二月初一）｜汕头：阴 16°C",
+  "date_text": "2026年12月25日 星期五（农历二月初一）",
+  "weather_text": "汕头：阴 16°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "俄防部宣布临时停火",
-      "reason": "俄乌冲突出现新转折",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml"
+      "title": "俄对日制裁 禁16人入境",
+      "reason": "俄日关系紧张，制裁升级",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml"
     },
     {
-      "title": "A股午评：2600股飘红",
-      "reason": "沪指微跌，市场波动加剧",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml"
+      "title": "俄乌圣诞停火互指违规",
+      "reason": "停火执行争议加剧冲突",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml"
     },
     {
-      "title": "AI味儿是什么",
-      "reason": "AI技术引发热议",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml"
+      "title": "AI组团造城 复刻曼哈顿",
+      "reason": "AI大模型城市模拟突破",
+      "link": "https://www.ithome.com/1/047/452.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "俄防部宣布全线临时停火",
-      "summary": "24日至26日特别军事行动全线停火三天",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml"
+      "short_title": "俄对日制裁 禁入16人",
+      "summary": "俄罗斯回应日本制裁，禁止16名日本人入境。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "阿富汗对巴基斯坦实施报复空袭",
-      "summary": "阿方称为回应巴基斯坦行动进行空袭",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml"
+      "short_title": "菲律宾海域5.3级地震 多地有感",
+      "summary": "菲律宾南部海域发生5.3级地震，沿海多地感受到震动。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754480.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "超七成韩游客满意中国旅游",
-      "summary": "最新调查显示韩游客对华旅游满意度高",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml"
+      "short_title": "可降解封堵器助先心病儿童",
+      "summary": "国产可降解封堵器为先天性心脏病患儿提供新治疗方案。",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754709.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "消费品以旧换新惠超3亿人次",
-      "summary": "今年政策推动旧换新，受惠人数破3亿",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml"
+      "short_title": "机器人教师新职业 引担忧",
+      "summary": "女子教机器人上课，担心被AI取代，引发职业焦虑。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754578.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "特朗普称俄乌圣诞停火生效",
-      "summary": "特朗普期待双方全面履行停火承诺",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml"
+      "short_title": "深汇保惠及2.5万微企",
+      "summary": "“深汇保”汇率避险政策帮助超2.5万中小微企业。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754720.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI味儿到底是什么味儿",
-      "summary": "探讨AI技术的独特风格与影响",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml"
-    },
-    {
-      "category": "AI重点",
-      "short_title": "美警试用AI转录效率低",
-      "summary": "AI转录耗时比省时更多，效果不佳",
-      "link": "https://www.ithome.com/1/046/798.htm"
+      "short_title": "AI组团造城 重现曼哈顿骑行",
+      "summary": "100+ AI模型合作，Claude复刻曼哈顿街头骑...",
+      "link": "https://www.ithome.com/1/047/452.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美收紧芯片出口管制成负效应",
-      "summary": "美国限制芯片出口导致产业受损",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml"
-    },
-    {
-      "category": "国际/宏观重点",
-      "short_title": "巴西谴责美对古巴动武言论",
-      "summary": "巴西外交部批评美国威胁古巴",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml"
+      "short_title": "俄乌圣诞停火互指违规",
+      "summary": "俄乌停火首日互指对方违规，俄称乌方违规346次。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后2600只个股飘红",
-      "summary": "沪指微跌，深指、创业板收涨",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml"
+      "short_title": "A股午后普跌 超4600股飘绿",
+      "summary": "A股三大指数收跌，超4600只个股收盘下跌。",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "美国30年期贷款利率升至7.21%",
+      "summary": "美国30年期房贷利率上调至7.21%，创历史新高。",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml"
     }
   ],
   "futures": [
@@ -119,5 +113,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-24 14:34:55"
+  "updated_at": "2026-12-25 14:47:49"
 }

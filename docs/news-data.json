@@ -1,95 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月25日 星期五（农历二月初一）｜汕头：阴 16°C",
-  "date_text": "2026年12月25日 星期五（农历二月初一）",
-  "weather_text": "汕头：阴 16°C",
-  "total_count": 9,
+  "title": "MSAI今日新闻｜2026年12月26日 星期六（农历二月初一）｜汕头：阴 12°C",
+  "date_text": "2026年12月26日 星期六（农历二月初一）",
+  "weather_text": "汕头：阴 12°C",
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "俄对日制裁 禁16人入境",
-      "reason": "俄日关系紧张，制裁升级",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml"
+      "title": "也门港口遭沙特空袭",
+      "reason": "沙特空袭波及也门关键港口",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml"
     },
     {
-      "title": "俄乌圣诞停火互指违规",
-      "reason": "停火执行争议加剧冲突",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml"
+      "title": "俄罗斯与乌克兰称圣诞停火遭破坏",
+      "reason": "圣诞停火破裂加剧俄乌冲突",
+      "link": "https://www.voachinese.com/a/us-russia-ukraine-ceasefire-20261225/8240055.html"
     },
     {
-      "title": "AI组团造城 复刻曼哈顿",
-      "reason": "AI大模型城市模拟突破",
-      "link": "https://www.ithome.com/1/047/452.htm"
+      "title": "我国人形机器人占全球九成",
+      "reason": "国产人形机器人领跑全球市场",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "俄对日制裁 禁入16人",
-      "summary": "俄罗斯回应日本制裁，禁止16名日本人入境。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml"
+      "short_title": "也门两港口遭沙特空袭",
+      "summary": "胡塞武装称沙特对也门港口发动空袭",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "菲律宾海域5.3级地震 多地有感",
-      "summary": "菲律宾南部海域发生5.3级地震，沿海多地感受到震动。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754480.shtml"
+      "short_title": "安徽铜陵炼钢厂爆炸致死",
+      "summary": "转炉喷爆导致4人死亡，现场救援紧急",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "可降解封堵器助先心病儿童",
-      "summary": "国产可降解封堵器为先天性心脏病患儿提供新治疗方案。",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754709.shtml"
+      "short_title": "脱贫后防止规模返贫",
+      "summary": "党校微讲堂探讨返贫风险防控措施",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "机器人教师新职业 引担忧",
-      "summary": "女子教机器人上课，担心被AI取代，引发职业焦虑。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754578.shtml"
+      "short_title": "武藏野和平战争展呼正视史",
+      "summary": "日本民间展览呼吁正视历史争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "深汇保惠及2.5万微企",
-      "summary": "“深汇保”汇率避险政策帮助超2.5万中小微企业。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754720.shtml"
+      "short_title": "乌兹别克斯坦新工业政策",
+      "summary": "加快产业转型提升制造业竞争力",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI组团造城 重现曼哈顿骑行",
-      "summary": "100+ AI模型合作，Claude复刻曼哈顿街头骑...",
-      "link": "https://www.ithome.com/1/047/452.htm"
+      "short_title": "AI赋能物业行业升级",
+      "summary": "数智化改造推动物业服务智能化",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "我国人形机器人占全球九成",
+      "summary": "2026年出货量居全球首位",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "俄乌圣诞停火互指违规",
-      "summary": "俄乌停火首日互指对方违规，俄称乌方违规346次。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml"
+      "short_title": "俄乌圣诞停火被破坏",
+      "summary": "双方指责对方违背停火协议",
+      "link": "https://www.voachinese.com/a/us-russia-ukraine-ceasefire-20261225/8240055.html"
+    },
+    {
+      "category": "国际/宏观重点",
+      "short_title": "特朗普将限芯片出口中国",
+      "summary": "美方计划限制高端芯片对华供应",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E9%A2%84%E8%A8%80-%E6%B7%B7%E4%B9%B1-%E5%9B%9E%E8%AF%BA-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后普跌 超4600股飘绿",
-      "summary": "A股三大指数收跌，超4600只个股收盘下跌。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "美国30年期贷款利率升至7.21%",
-      "summary": "美国30年期房贷利率上调至7.21%，创历史新高。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml"
+      "short_title": "30项硬举措护航民营",
+      "summary": "推出多项政策支持民营企业发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "80.63",
+      "pct": -0.8119079837618535,
+      "trend": "down"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "3,651.50",
+      "pct": 0.9091913999889486,
+      "trend": "up"
     },
     {
       "name": "大连棕榈油",
@@ -101,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "7,287.00",
+      "pct": -0.03,
+      "trend": "down"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "8,072.00",
+      "pct": -0.26,
+      "trend": "down"
     }
   ],
-  "updated_at": "2026-12-25 14:47:49"
+  "updated_at": "2026-12-26 14:29:45"
 }

@@ -1,101 +1,101 @@
 {
-  "title": "MSAI今日新闻｜2026年12月26日 星期六（农历二月初一）｜汕头：阴 12°C",
-  "date_text": "2026年12月26日 星期六（农历二月初一）",
-  "weather_text": "汕头：阴 12°C",
+  "title": "MSAI今日新闻｜2026年12月27日 星期日（农历二月初一）｜汕头：多云 14°C",
+  "date_text": "2026年12月27日 星期日（农历二月初一）",
+  "weather_text": "汕头：多云 14°C",
   "total_count": 10,
   "hotspots": [
     {
-      "title": "也门港口遭沙特空袭",
-      "reason": "沙特空袭波及也门关键港口",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml"
+      "title": "沙特拦截胡塞导弹致伤",
+      "reason": "突发冲突致2死24伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml"
     },
     {
-      "title": "俄罗斯与乌克兰称圣诞停火遭破坏",
-      "reason": "圣诞停火破裂加剧俄乌冲突",
-      "link": "https://www.voachinese.com/a/us-russia-ukraine-ceasefire-20261225/8240055.html"
+      "title": "美芯片出口管制威胁供应链",
+      "reason": "国际金融波动或影响全球",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
     },
     {
-      "title": "我国人形机器人占全球九成",
-      "reason": "国产人形机器人领跑全球市场",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml"
+      "title": "俄军导弹袭击基辅致伤亡",
+      "reason": "圣诞停火后突发袭击",
+      "link": "https://www.voachinese.com/a/russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed-20261226/8240313.html"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "也门两港口遭沙特空袭",
-      "summary": "胡塞武装称沙特对也门港口发动空袭",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml"
+      "short_title": "沙特拦截胡塞导弹致2死24伤",
+      "summary": "沙特防空成功拦截，导致2人死亡24人受伤",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "安徽铜陵炼钢厂爆炸致死",
-      "summary": "转炉喷爆导致4人死亡，现场救援紧急",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml"
+      "short_title": "俄军导弹袭基辅致1死13伤",
+      "summary": "圣诞停火后俄军使用导弹无人机攻击基辅",
+      "link": "https://www.voachinese.com/a/russia-attacks-kyv-after-christmas-ceasefire-one-person-killed-20261226/8240313.html"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "脱贫后防止规模返贫",
-      "summary": "党校微讲堂探讨返贫风险防控措施",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml"
+      "short_title": "外媒聚焦中国机器人关键",
+      "summary": "全球媒体称中国掌握机器人竞赛‘钥匙’",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "武藏野和平战争展呼正视史",
-      "summary": "日本民间展览呼吁正视历史争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml"
+      "short_title": "约20架美机集结佛罗里达",
+      "summary": "俄媒称约20架美军机向佛罗里达聚集",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "乌兹别克斯坦新工业政策",
-      "summary": "加快产业转型提升制造业竞争力",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml"
+      "short_title": "日本防卫预算引民忧",
+      "summary": "日本舆论反对防卫开支增加，担心经济民生受影响",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI赋能物业行业升级",
-      "summary": "数智化改造推动物业服务智能化",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml"
-    },
-    {
-      "category": "AI重点",
-      "short_title": "我国人形机器人占全球九成",
-      "summary": "2026年出货量居全球首位",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml"
+      "short_title": "AI眼镜零售额涨83.3%",
+      "summary": "前11月中国AI眼镜网上零售额同比增长83.3%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "俄乌圣诞停火被破坏",
-      "summary": "双方指责对方违背停火协议",
-      "link": "https://www.voachinese.com/a/us-russia-ukraine-ceasefire-20261225/8240055.html"
+      "short_title": "美芯片管制威胁供应链",
+      "summary": "美国芯片出口管制法案引全球供应链担忧",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "特朗普将限芯片出口中国",
-      "summary": "美方计划限制高端芯片对华供应",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E9%A2%84%E8%A8%80-%E6%B7%B7%E4%B9%B1-%E5%9B%9E%E8%AF%BA-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6"
+      "short_title": "俄发射联盟-2.1b火箭",
+      "summary": "俄罗斯国防部宣布成功发射联盟-2.1b运载火箭",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "30项硬举措护航民营",
-      "summary": "推出多项政策支持民营企业发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml"
+      "short_title": "工业企业利润增14.8%",
+      "summary": "前11月规模以上工业企业利润同比增长14.8%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "河北工艺品出口迎高峰",
+      "summary": "新年临近，河北多地工艺品出口量大幅上升",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "80.63",
-      "pct": -0.8119079837618535,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "COMEX黄金",
       "history_url": "https://www.investing.com/commodities/gold-historical-data",
-      "price": "3,651.50",
-      "pct": 0.9091913999889486,
-      "trend": "up"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "大连棕榈油",
@@ -107,17 +107,17 @@
     {
       "name": "聚丙烯(PP)",
       "history_url": "https://www.investing.com/commodities/pp-futures-historical-data",
-      "price": "7,287.00",
-      "pct": -0.03,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     },
     {
       "name": "聚乙烯(PE)",
       "history_url": "https://www.investing.com/commodities/lldpe-futures-historical-data",
-      "price": "8,072.00",
-      "pct": -0.26,
-      "trend": "down"
+      "price": "价格待更新",
+      "pct": null,
+      "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-26 14:29:45"
+  "updated_at": "2026-12-27 14:20:15"
 }

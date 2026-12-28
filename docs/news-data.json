@@ -1,85 +1,91 @@
 {
-  "title": "MSAI今日新闻｜2026年12月27日 星期日（农历二月初一）｜汕头：多云 14°C",
-  "date_text": "2026年12月27日 星期日（农历二月初一）",
-  "weather_text": "汕头：多云 14°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2026年12月28日 星期一（农历二月初一）｜汕头：阴 15°C",
+  "date_text": "2026年12月28日 星期一（农历二月初一）",
+  "weather_text": "汕头：阴 15°C",
+  "total_count": 11,
   "hotspots": [
     {
-      "title": "沙特拦截胡塞导弹致伤",
-      "reason": "突发冲突致2死24伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml"
+      "title": "特朗普称古巴生产导弹无人机",
+      "reason": "突发国际安全争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
     },
     {
-      "title": "美芯片出口管制威胁供应链",
-      "reason": "国际金融波动或影响全球",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
+      "title": "美AI企业大规模购书争议",
+      "reason": "AI训练数据引发伦理争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
     },
     {
-      "title": "俄军导弹袭击基辅致伤亡",
-      "reason": "圣诞停火后突发袭击",
-      "link": "https://www.voachinese.com/a/russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed-20261226/8240313.html"
+      "title": "菲律宾西达沃海域5.5级地震",
+      "reason": "突发自然灾害，地区关注",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "沙特拦截胡塞导弹致2死24伤",
-      "summary": "沙特防空成功拦截，导致2人死亡24人受伤",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml"
+      "short_title": "特朗普称古巴生产导弹无人机",
+      "summary": "特朗普指古巴已具备导弹与无人机生产能力",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "俄军导弹袭基辅致1死13伤",
-      "summary": "圣诞停火后俄军使用导弹无人机攻击基辅",
-      "link": "https://www.voachinese.com/a/russia-attacks-kyv-after-christmas-ceasefire-one-person-killed-20261226/8240313.html"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "外媒聚焦中国机器人关键",
-      "summary": "全球媒体称中国掌握机器人竞赛‘钥匙’",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "约20架美机集结佛罗里达",
-      "summary": "俄媒称约20架美军机向佛罗里达聚集",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "日本防卫预算引民忧",
-      "summary": "日本舆论反对防卫开支增加，担心经济民生受影响",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml"
+      "short_title": "菲律宾西达沃海域5.5级地震",
+      "summary": "西达沃省近海发生5.5级地震，暂无人员伤亡报告",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "AI眼镜零售额涨83.3%",
-      "summary": "前11月中国AI眼镜网上零售额同比增长83.3%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
+      "short_title": "广东制造业原生AI重塑生产",
+      "summary": "广东企业引入原生AI技术，提升制造效率与质量",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755866.shtml"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "美AI企业大批购书训练模型",
+      "summary": "美国AI公司为模型训练大量购买实体书后废弃，引发争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美芯片管制威胁供应链",
-      "summary": "美国芯片出口管制法案引全球供应链担忧",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
+      "short_title": "普京称愿恢复与欧全面关系",
+      "summary": "普京表示希望乌克兰和平，俄方愿重建与欧洲全面关系",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "俄发射联盟-2.1b火箭",
-      "summary": "俄罗斯国防部宣布成功发射联盟-2.1b运载火箭",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml"
+      "short_title": "澳学者批美禁华车破自由贸易",
+      "summary": "澳大利亚学者称美众议院禁华汽车是自由贸易的谎言",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "工业企业利润增14.8%",
-      "summary": "前11月规模以上工业企业利润同比增长14.8%",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml"
+      "short_title": "A股午后超3100只跌绿",
+      "summary": "沪指深指微跌，创业板收涨，逾3100只个股下跌",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755879.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "河北工艺品出口迎高峰",
-      "summary": "新年临近，河北多地工艺品出口量大幅上升",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml"
+      "short_title": "中国电力市场交易电量破7万亿",
+      "summary": "2026年前11月电力交易电量突破7万亿千瓦时",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "杨静油画作品亮相中国美术馆",
+      "summary": "画家杨静以油画笔触呈现东方写意，作品在美术馆展出",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "西侯度火种到庄上绿电零碳样本",
+      "summary": "从西侯度火种到庄上村绿电，展示中国农村零碳实践",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "爱尔眼科成跨境眼科“中国选项”",
+      "summary": "爱尔眼科提供跨境眼科服务，成为海外患者首选",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
     }
   ],
   "futures": [
@@ -119,5 +125,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-27 14:20:15"
+  "updated_at": "2026-12-28 15:14:31"
 }

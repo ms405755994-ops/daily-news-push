@@ -1,91 +1,85 @@
 {
-  "title": "MSAI今日新闻｜2026年12月28日 星期一（农历二月初一）｜汕头：阴 15°C",
-  "date_text": "2026年12月28日 星期一（农历二月初一）",
-  "weather_text": "汕头：阴 15°C",
-  "total_count": 11,
+  "title": "MSAI今日新闻｜2026年12月29日 星期二（农历二月初一）｜汕头：阴 17°C",
+  "date_text": "2026年12月29日 星期二（农历二月初一）",
+  "weather_text": "汕头：阴 17°C",
+  "total_count": 10,
   "hotspots": [
     {
-      "title": "特朗普称古巴生产导弹无人机",
-      "reason": "突发国际安全争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
+      "title": "美国古巴“闪电袭击”图谋",
+      "reason": "突发美古紧张局势，影响地区安全",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756383.shtml"
     },
     {
-      "title": "美AI企业大规模购书争议",
-      "reason": "AI训练数据引发伦理争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
+      "title": "俄导弹误入芬兰，普京将查",
+      "reason": "突发俄芬空域事件，牵动北欧安全",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756417.shtml"
     },
     {
-      "title": "菲律宾西达沃海域5.5级地震",
-      "reason": "突发自然灾害，地区关注",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml"
+      "title": "华为AI代工厂开工率97%",
+      "reason": "AI芯片产能提升，助力国产半导体",
+      "link": "https://www.ithome.com/1/049/101.htm"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "特朗普称古巴生产导弹无人机",
-      "summary": "特朗普指古巴已具备导弹与无人机生产能力",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
+      "short_title": "美国警告古巴旅行受限",
+      "summary": "美国更新古巴旅行警告并暂停航班",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756383.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "菲律宾西达沃海域5.5级地震",
-      "summary": "西达沃省近海发生5.5级地震，暂无人员伤亡报告",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml"
+      "short_title": "俄导弹误入芬兰领空",
+      "summary": "普京称因技术故障俄导弹误闯芬兰，将展开调查",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756417.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "“赤霄”人造太阳再突破",
+      "summary": "核心测试装置取得新进展，推动聚变研发",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756578.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "陕西渭南物流港项目开工",
+      "summary": "打造关中东部公铁联运枢纽，提升物流效率",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "2025年农业增值占GDP14.98...",
+      "summary": "国家统计局公布农业产业比重新数据",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756574.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "广东制造业原生AI重塑生产",
-      "summary": "广东企业引入原生AI技术，提升制造效率与质量",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755866.shtml"
+      "short_title": "AI影视内容如何被看见",
+      "summary": "探讨分发生态让好作品触达观众",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756491.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "美AI企业大批购书训练模型",
-      "summary": "美国AI公司为模型训练大量购买实体书后废弃，引发争议",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
+      "short_title": "华为AI芯片代工开工率97%",
+      "summary": "日媒称华为昇腾代工厂产能接近满负荷",
+      "link": "https://www.ithome.com/1/049/101.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "普京称愿恢复与欧全面关系",
-      "summary": "普京表示希望乌克兰和平，俄方愿重建与欧洲全面关系",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml"
+      "short_title": "特朗普称不签芯片法案将生效",
+      "summary": "美国总统表态芯片出口管制将以法案形式实施",
+      "link": "https://www.voachinese.com/a/trump-said-he-will-not-sign-chip-control-bill-but-will-let-it-move-forward-20261228/8240911.html"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "澳学者批美禁华车破自由贸易",
-      "summary": "澳大利亚学者称美众议院禁华汽车是自由贸易的谎言",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml"
+      "short_title": "数字经济核心产业占GDP 11%",
+      "summary": "2025年数字经济核心产业比重提升至11%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756582.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后超3100只跌绿",
-      "summary": "沪指深指微跌，创业板收涨，逾3100只个股下跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755879.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "中国电力市场交易电量破7万亿",
-      "summary": "2026年前11月电力交易电量突破7万亿千瓦时",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "杨静油画作品亮相中国美术馆",
-      "summary": "画家杨静以油画笔触呈现东方写意，作品在美术馆展出",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "西侯度火种到庄上绿电零碳样本",
-      "summary": "从西侯度火种到庄上村绿电，展示中国农村零碳实践",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "爱尔眼科成跨境眼科“中国选项”",
-      "summary": "爱尔眼科提供跨境眼科服务，成为海外患者首选",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml"
+      "short_title": "沐曦股份全栈自研算力底座",
+      "summary": "民营硬科技打造自研算力平台，布局长远",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756552.shtml"
     }
   ],
   "futures": [
@@ -125,5 +119,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-28 15:14:31"
+  "updated_at": "2026-12-29 15:34:29"
 }

@@ -1,85 +1,85 @@
 {
-  "title": "MSAI今日新闻｜2026年12月30日 星期三（农历二月初一）｜汕头：多云 21°C",
-  "date_text": "2026年12月30日 星期三（农历二月初一）",
-  "weather_text": "汕头：多云 21°C",
+  "title": "MSAI今日新闻｜2026年12月31日 星期四（农历二月初一）｜汕头：阴 22°C",
+  "date_text": "2026年12月31日 星期四（农历二月初一）",
+  "weather_text": "汕头：阴 22°C",
   "total_count": 10,
   "hotspots": [
     {
-      "title": "金正恩谴责美袭古巴",
-      "reason": "朝美古巴冲突升级，牵动地区局势",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757125.shtml"
+      "title": "特朗普讨论伊朗空袭",
+      "reason": "美国可能重启对伊朗军事行动",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml"
     },
     {
-      "title": "A股超4600只跌，三指数收跌",
-      "reason": "A股大幅下跌，市场情绪转弱",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757141.shtml"
+      "title": "美联储纪要：官员预加息",
+      "reason": "加息预期升温，金融市场波动",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml"
     },
     {
-      "title": "Anthropic被全球开发者抵...",
-      "reason": "Anthropic遭抵制，AI竞争加剧",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml"
+      "title": "银企直联遭AI攻击",
+      "reason": "AI攻击冲击金融安全引关注",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "日本青森县4.9级地震 多地有感",
-      "summary": "青森县发生4.9级地震，周边地区感受到震动。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml"
+      "short_title": "特朗普召内阁讨论伊朗空袭",
+      "summary": "美国总统考虑重启对伊空袭",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "比利时警方新年前夕逮捕嫌疑人，阻止枪...",
-      "summary": "比利时警方新年前夕逮捕嫌疑人，阻止枪击爆炸。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml"
+      "short_title": "印尼爪哇海域6级地震",
+      "summary": "爪哇岛南部海域发生6.0级地震",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "红河断层钻探主孔达3000米",
-      "summary": "中国地震实验场红河断裂主孔顺利钻至3000米。",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml"
+      "short_title": "马尔代夫大使赞中国经济",
+      "summary": "中国体量与增速对全球经济有积极影响",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757729.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "工信部批准200项行业标准",
-      "summary": "包括汽车动力系统芯片在内的200项标准获批。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757072.shtml"
+      "short_title": "欧盟启动反砍伐条例",
+      "summary": "欧盟正式实施《反森林砍伐条例》",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "平台经济发布“幽灵店铺”国标",
-      "summary": "强制性国标出台，防范平台经济中幽灵店铺。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757196.shtml"
+      "short_title": "美联储纪要称将继续加息",
+      "summary": "官员普遍预计未来继续加息",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "韩国巨资扶持青年AI人才",
-      "summary": "韩国提供最高5400万韩元奖励，鼓励青年从事AI。",
-      "link": "https://www.ithome.com/1/049/701.htm"
-    },
-    {
-      "category": "AI重点",
-      "short_title": "Anthropic遭全球开发者抵制",
-      "summary": "美国AI公司Anthropic因争议被开发者社区抵制...",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml"
+      "short_title": "银企直联账户遭AI攻击",
+      "summary": "多家企业账户被AI攻击，资金安全受疑",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "金正恩谴责美军袭击古巴",
-      "summary": "金正恩指美军行动越过红线，强烈批评。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757125.shtml"
+      "short_title": "美民主党欲阻止对古巴动武",
+      "summary": "美国民主党计划阻止政府继续对古巴使用武力",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "胡塞称沙特空袭红海港口，致37人死亡",
-      "summary": "胡塞称沙特空袭红海港口，致37人死亡。",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml"
+      "short_title": "美国2026年全球军事行动概览",
+      "summary": "一分钟看美国在拉美、中东、非洲的军事部署",
+      "link": "http://www.chinanews.com.cn/shipin/2026/12-31/news1079529.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后超4600只跌三指数全跌",
-      "summary": "超4600只个股下跌，三大指数同步收跌。",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757141.shtml"
+      "short_title": "中国对加商品加征关税",
+      "summary": "调整对原产于加拿大部分进口商品的关税",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757853.shtml"
+    },
+    {
+      "category": "金融重点",
+      "short_title": "A股午后三指数全涨",
+      "summary": "三大指数收涨，超4500只个股飘红",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml"
     }
   ],
   "futures": [
@@ -119,5 +119,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-30 15:01:37"
+  "updated_at": "2026-12-31 15:05:44"
 }

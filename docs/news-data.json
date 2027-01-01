@@ -1,85 +1,85 @@
 {
-  "title": "MSAI今日新闻｜2026年12月31日 星期四（农历二月初一）｜汕头：阴 22°C",
-  "date_text": "2026年12月31日 星期四（农历二月初一）",
-  "weather_text": "汕头：阴 22°C",
+  "title": "MSAI今日新闻｜2027年1月1日 星期五（农历二月初一）｜汕头：阴 17°C",
+  "date_text": "2027年1月1日 星期五（农历二月初一）",
+  "weather_text": "汕头：阴 17°C",
   "total_count": 10,
   "hotspots": [
     {
-      "title": "特朗普讨论伊朗空袭",
-      "reason": "美国可能重启对伊朗军事行动",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml"
+      "title": "美国30年期贷款利率升至7.25...",
+      "reason": "美国长期贷款利率创新高",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
     },
     {
-      "title": "美联储纪要：官员预加息",
-      "reason": "加息预期升温，金融市场波动",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml"
+      "title": "沙特拦截弹道导弹，亦门空袭升级",
+      "reason": "中东冲突升级，牵动地区安全",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml"
     },
     {
-      "title": "银企直联遭AI攻击",
-      "reason": "AI攻击冲击金融安全引关注",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml"
+      "title": "美国AI巨头遭开源浪潮抵制",
+      "reason": "AI行业格局受开源冲击",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "特朗普召内阁讨论伊朗空袭",
-      "summary": "美国总统考虑重启对伊空袭",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml"
+      "short_title": "沙特拦截弹道导弹，胡塞武装遭空袭",
+      "summary": "沙特成功拦截弹道导弹，亦门政府发动48次空袭",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "印尼爪哇海域6级地震",
-      "summary": "爪哇岛南部海域发生6.0级地震",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml"
+      "short_title": "茶叶零关税机遇凸显",
+      "summary": "一片茶叶背后揭示零关税贸易新机遇",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "马尔代夫大使赞中国经济",
-      "summary": "中国体量与增速对全球经济有积极影响",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757729.shtml"
+      "short_title": "绍兴手工黄酒酿新酒香",
+      "summary": "新生代在黄酒第一村创新酿造工艺",
+      "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758447.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "欧盟启动反砍伐条例",
-      "summary": "欧盟正式实施《反森林砍伐条例》",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml"
-    },
-    {
-      "category": "今日三大新闻",
-      "short_title": "美联储纪要称将继续加息",
-      "summary": "官员普遍预计未来继续加息",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml"
+      "short_title": "山东机器人加速上班",
+      "summary": "机器人从秀场走进工厂，实现打卡上班",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "银企直联账户遭AI攻击",
-      "summary": "多家企业账户被AI攻击，资金安全受疑",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml"
+      "short_title": "马来西亚抓AI红利推动升级",
+      "summary": "出口增长逾四成，AI助力产业转型",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758232.shtml"
+    },
+    {
+      "category": "AI重点",
+      "short_title": "美国AI巨头遭开源抵制",
+      "summary": "安全名义筑壁垒，开源浪潮形成挑战",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美民主党欲阻止对古巴动武",
-      "summary": "美国民主党计划阻止政府继续对古巴使用武力",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml"
+      "short_title": "中国空间站向世界开放",
+      "summary": "和平利用太空，站点向各国敞开大门",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758021.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "美国2026年全球军事行动概览",
-      "summary": "一分钟看美国在拉美、中东、非洲的军事部署",
-      "link": "http://www.chinanews.com.cn/shipin/2026/12-31/news1079529.shtml"
+      "short_title": "印尼经济提速保持5%增长",
+      "summary": "多季度经济增长超5%，表现强劲",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "中国对加商品加征关税",
-      "summary": "调整对原产于加拿大部分进口商品的关税",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757853.shtml"
+      "short_title": "美国30年期贷款利率升至7.25%",
+      "summary": "创六周最高，显示美国房贷成本上升",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
     },
     {
       "category": "金融重点",
-      "short_title": "A股午后三指数全涨",
-      "summary": "三大指数收涨，超4500只个股飘红",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml"
+      "short_title": "南非兰特跌破18关口创年度新低",
+      "summary": "兰特汇率跌破18，创2021年以来最大跌幅",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml"
     }
   ],
   "futures": [
@@ -119,5 +119,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2026-12-31 15:05:44"
+  "updated_at": "2027-01-01 15:28:56"
 }

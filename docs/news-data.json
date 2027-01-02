@@ -1,94 +1,88 @@
 {
-  "title": "MSAI今日新闻｜2027年1月1日 星期五（农历二月初一）｜汕头：阴 17°C",
-  "date_text": "2027年1月1日 星期五（农历二月初一）",
-  "weather_text": "汕头：阴 17°C",
-  "total_count": 10,
+  "title": "MSAI今日新闻｜2027年1月2日 星期六（农历二月初一）｜汕头：多云 18°C",
+  "date_text": "2027年1月2日 星期六（农历二月初一）",
+  "weather_text": "汕头：多云 18°C",
+  "total_count": 9,
   "hotspots": [
     {
-      "title": "美国30年期贷款利率升至7.25...",
-      "reason": "美国长期贷款利率创新高",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
+      "title": "伊朗最高领袖死亡传闻",
+      "reason": "突发国际政治动态",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml"
     },
     {
-      "title": "沙特拦截弹道导弹，亦门空袭升级",
-      "reason": "中东冲突升级，牵动地区安全",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml"
+      "title": "法国跨年夜爆炸致伤",
+      "reason": "突发海外安全事件",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml"
     },
     {
-      "title": "美国AI巨头遭开源浪潮抵制",
-      "reason": "AI行业格局受开源冲击",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml"
+      "title": "云南算力平台上线",
+      "reason": "AI算力提升助产业",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml"
     }
   ],
   "news_items": [
     {
       "category": "突发新闻",
-      "short_title": "沙特拦截弹道导弹，胡塞武装遭空袭",
-      "summary": "沙特成功拦截弹道导弹，亦门政府发动48次空袭",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml"
+      "short_title": "伊朗最高领袖或在袭击中身亡",
+      "summary": "官员称正在评估伊朗领袖死亡情况",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml"
     },
     {
       "category": "突发新闻",
-      "short_title": "茶叶零关税机遇凸显",
-      "summary": "一片茶叶背后揭示零关税贸易新机遇",
-      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml"
+      "short_title": "伊斯兰革命顾问赛义德在袭击中死亡",
+      "summary": "美以联合行动导致高级顾问遇难",
+      "link": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215466.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "绍兴手工黄酒酿新酒香",
-      "summary": "新生代在黄酒第一村创新酿造工艺",
-      "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758447.shtml"
+      "short_title": "党校微讲堂：提升居民消费意愿",
+      "summary": "探讨增强消费能力的政策措施",
+      "link": "https://www.chinanews.com.cn/ll/2027/01-02/10758902.shtml"
     },
     {
       "category": "今日三大新闻",
-      "short_title": "山东机器人加速上班",
-      "summary": "机器人从秀场走进工厂，实现打卡上班",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml"
+      "short_title": "浙江玉环机器人产业开门红",
+      "summary": "县域机器人企业新年业绩喜人",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml"
+    },
+    {
+      "category": "今日三大新闻",
+      "short_title": "经济日报评习近平新年贺词",
+      "summary": "号召凝聚时代力量学习新年讲话",
+      "link": "https://www.chinanews.com.cn/ll/2027/01-02/10758915.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "马来西亚抓AI红利推动升级",
-      "summary": "出口增长逾四成，AI助力产业转型",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758232.shtml"
+      "short_title": "云南算力平台上线 助推AI",
+      "summary": "聚合算力资源促进人工智能发展",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml"
     },
     {
       "category": "AI重点",
-      "short_title": "美国AI巨头遭开源抵制",
-      "summary": "安全名义筑壁垒，开源浪潮形成挑战",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml"
+      "short_title": "日立索尼联手培养芯片设计人才",
+      "summary": "十年计划培养6600名芯片设计师",
+      "link": "https://www.ithome.com/1/050/939.htm"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "中国空间站向世界开放",
-      "summary": "和平利用太空，站点向各国敞开大门",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758021.shtml"
+      "short_title": "伊朗安全副秘书巴盖里身亡",
+      "summary": "外媒报道伊朗高官在袭击中死亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml"
     },
     {
       "category": "国际/宏观重点",
-      "short_title": "印尼经济提速保持5%增长",
-      "summary": "多季度经济增长超5%，表现强劲",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "美国30年期贷款利率升至7.25%",
-      "summary": "创六周最高，显示美国房贷成本上升",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
-    },
-    {
-      "category": "金融重点",
-      "short_title": "南非兰特跌破18关口创年度新低",
-      "summary": "兰特汇率跌破18，创2021年以来最大跌幅",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml"
+      "short_title": "法国跨年篝火爆炸致30余伤",
+      "summary": "北部城市篝火活动爆炸伤者超三十",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml"
     }
   ],
   "futures": [
     {
       "name": "WTI原油",
       "history_url": "https://www.investing.com/commodities/crude-oil-historical-data",
-      "price": "价格待更新",
-      "pct": null,
-      "trend": "flat"
+      "price": "80.64",
+      "pct": 5.605028810895758,
+      "trend": "up"
     },
     {
       "name": "COMEX黄金",
@@ -119,5 +113,5 @@
       "trend": "flat"
     }
   ],
-  "updated_at": "2027-01-01 15:28:56"
+  "updated_at": "2027-01-02 14:57:06"
 }
